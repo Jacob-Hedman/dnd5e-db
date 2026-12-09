@@ -44,7 +44,7 @@ python3 scripts/build.py              # rebuild dnd5e.db from the committed sour
 Merge rule: where the SRD and the wiki have the same entry (same table, ruleset and name, with
 "Melf's Acid Arrow" = "Acid Arrow"), the SRD row is kept and gets `data.also_in` / `data.aka`.
 
-Excluded from the wiki: Unearthed Arcana, homebrew (incl. Blood Hunter), Plane Shift, DMs Guild and
+Excluded from the wiki: Unearthed Arcana, homebrew (Blood Hunter excepted: included, tagged third-party), Plane Shift, DMs Guild and
 community material. Published non-WotC books (Tal'Dorei) are kept as `content_type = 'third-party'`.
 The list of skipped pages is in `meta.wikidot_excluded`.
 
