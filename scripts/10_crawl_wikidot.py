@@ -30,19 +30,19 @@ UA = "Mozilla/5.0 (compatible; codex-builder/1.0; private reference build)"
 KEEP_CATEGORIES = {
     "spell", "lineage", "feat", "background", "wondrous-items", "poisons", "siege-equipment",
     "artificer", "barbarian", "bard", "cleric", "druid", "fighter", "monk", "paladin", "ranger",
-    "rogue", "sorcerer", "warlock", "wizard", "spells",
+    "rogue", "sorcerer", "warlock", "wizard", "spells", "blood-hunter",
 }
 # Bare pages (no category) worth fetching: class pages, lists, equipment and misc rules.
 KEEP_BARE = {
     "artificer", "barbarian", "bard", "cleric", "druid", "fighter", "monk", "paladin", "ranger",
-    "rogue", "sorcerer", "warlock", "wizard", "spells", "lineage", "feats", "backgrounds",
+    "rogue", "sorcerer", "warlock", "wizard", "spells", "lineage", "feats", "backgrounds", "blood-hunter",
     "weapons", "armor", "adventuring-gear", "tools", "firearms", "mounts-vehicles", "trinkets",
     "wondrous-items", "poisons", "explosives", "siege-equipment", "artifact-properties",
     "draconic-gifts", "dark-gifts", "supernatural-gifts", "charms", "this-is-your-life",
     "sidekicks", "spell-points", "madness", "renown", "lineage-feats", "racial-feats",
 }
 # Never fetched: UA, homebrew, and anything that names them.
-SKIP_RE = re.compile(r"(^|[-:])(ua|homebrew|blood-hunter|7pack|mystic|discipline|revised|ambuscade|multisubclass|wip|deleted)([-:]|$)")
+SKIP_RE = re.compile(r"(^|[-:])(ua|homebrew|7pack|mystic|discipline|revised|ambuscade|multisubclass|wip|deleted)([-:]|$)")
 
 
 def fetch(url: str) -> bytes:

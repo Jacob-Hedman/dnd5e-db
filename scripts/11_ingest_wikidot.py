@@ -26,12 +26,30 @@ RAW = ROOT / "sources" / "wikidot" / "raw"
 BASE = "https://dnd5e.wikidot.com/"
 RS = "2014"
 CLASSES = ["artificer", "barbarian", "bard", "cleric", "druid", "fighter", "monk", "paladin", "ranger",
-           "rogue", "sorcerer", "warlock", "wizard"]
+           "rogue", "sorcerer", "warlock", "wizard", "blood-hunter"]
+# The Blood Hunter (Matthew Mercer / Critical Role, published on D&D Beyond): the one class from the wiki's
+# non-WotC material Jacob asked for (2026-12-09). Tagged third-party under one source name.
+BLOOD_HUNTER = "Blood Hunter (Critical Role)"
+BH_DATA = {
+    "proficiencies": ["Light Armor", "Medium Armor", "Shields", "Simple Weapons", "Martial Weapons", "Alchemist's Supplies",
+                      "Saving Throw: DEX", "Saving Throw: INT"],
+    "proficiency_choices": ["Choose three from Acrobatics, Arcana, Athletics, History, Insight, Investigation, Religion, and Survival"],
+    "multiclassing": {
+        "prerequisites": [{"ability_score": {"index": "int", "name": "INT"}, "minimum_score": 13}],
+        "prerequisite_options": {"choose": 1, "from": {"options": [
+            {"ability_score": {"index": "str", "name": "STR"}, "minimum_score": 13},
+            {"ability_score": {"index": "dex", "name": "DEX"}, "minimum_score": 13}]}},
+        # Not stated on the wiki page; taken as the class's armour and weapons (unverified against D&D Beyond).
+        "proficiencies": [{"name": n} for n in ("Light Armor", "Medium Armor", "Shields", "Simple Weapons", "Martial Weapons")],
+    },
+}
 # Class-category pages that are option lists, not subclasses.
 OPTION_PAGES = {
     "artificer:infusions": ("infusion", "artificer"),
     "warlock:eldritch-invocations": ("invocation", "warlock"),
     "fighter:battle-master:maneuvers": ("maneuver", "fighter"),
+    "blood-hunter:blood-curse": ("blood-curse", "blood-hunter"),
+    "blood-hunter:mutagens": ("mutagen", "blood-hunter"),
     "monk:four-elements:disciplines": ("elemental-discipline", "monk"),
 }
 SKIP_PAGE_RE = re.compile(r"(-hb|-reborn|-pc|testpage|page-setup)$|^fighter:(gunslinger|renegade)")
@@ -70,9 +88,11 @@ def first_source(sources: list[str]) -> str:
 
 
 def common_row(page: str, name: str, md: str, sources: list[str], data: dict | None = None) -> dict:
+    if page.startswith("blood-hunter"):
+        sources = [BLOOD_HUNTER]
     return {
         "slug": slugify(name), "name": name, "ruleset": RS, "source": first_source(sources),
-        "content_type": "third-party" if THIRD_PARTY_RE.search(first_source(sources)) else "official",
+        "content_type": "third-party" if THIRD_PARTY_RE.search(first_source(sources)) or page.startswith("blood-hunter") else "official",
         "license": "proprietary", "origin": "wikidot",
         "source_url": BASE + page, "text_md": md, "data": {**(data or {}), **({"sources": sources} if len(sources) > 1 else {})},
     }
@@ -361,9 +381,13 @@ def class_page(con, page, raw, md):
         con.execute("UPDATE class SET data=json_set(data, '$.wikidot_url', ?) WHERE id=?", (BASE + page, have[0]))
         report["class: matched SRD"] += 1
     else:
-        insert(con, "class", {**common_row(page, name, intro, ["Tasha's Cauldron of Everything"] if slug == "artificer" else []),
+        row = common_row(page, name, intro, ["Tasha's Cauldron of Everything"] if slug == "artificer" else [])
+        if slug == "blood-hunter":
+            row["data"] = {**row["data"], **BH_DATA}
+            hit_die = hit_die or re.search(r"Hit Dice:\**\s*1d(\d+)", md)
+        insert(con, "class", {**row,
                               "slug": slug, "hit_die": int(hit_die.group(1)) if hit_die else None,
-                              "primary_ability": "Intelligence" if slug == "artificer" else None,
+                              "primary_ability": "Intelligence" if slug == "artificer" else "Strength or Dexterity" if slug == "blood-hunter" else None,
                               "saving_throws": save_codes or None,
                               "spellcasting": "half" if slug == "artificer" else None,
                               "casting_ability": "int" if slug == "artificer" else None, "subclass_level": 3})
@@ -392,11 +416,22 @@ def class_page(con, page, raw, md):
             continue
         clean = re.sub(r"\s*\(Optional\)\s*$", "", title)
         upsert(con, "class_feature", {**common_row(page, clean, text, [], {"optional": title.endswith("(Optional)")}),
-                                      "source": "Tasha's Cauldron of Everything" if title.endswith("(Optional)") else (
+                                      "source": BLOOD_HUNTER if slug == "blood-hunter" else "Tasha's Cauldron of Everything" if title.endswith("(Optional)") else (
                                           "Tasha's Cauldron of Everything" if slug == "artificer" else "Player's Handbook"),
                                       "slug": f"{slug}-{slugify(clean)}", "class_slug": slug, "subclass_slug": None,
                                       "level": table_level(con, slug, clean) or feature_level(text)},
                "AND class_slug=? AND subclass_slug IS NULL", (slug,))
+
+
+def crimson_rites(con, md):
+    """The Blood Hunter's Crimson Rites ("***Rite of the Flame.*** …") as class options."""
+    for name, text in re.findall(r"^\*\*\*(Rite of [^.*]+)\.\*\*\*\s*(.+?)\s*$", md, re.M):
+        lvl = re.search(r"Prerequisite: (\d+)(?:st|nd|rd|th) level", text)
+        upsert(con, "class_option", {**common_row("blood-hunter", name, text, []), "kind": "crimson-rite",
+                                     "slug": f"crimson-rite-{slugify(name)}", "class_slug": "blood-hunter",
+                                     "prerequisite": f"{lvl.group(1)}th level" if lvl else None,
+                                     "level_min": int(lvl.group(1)) if lvl else None},
+               "AND kind=?", ("crimson-rite",))
 
 
 def subclass_page(con, page, raw, md):
@@ -416,7 +451,7 @@ def subclass_page(con, page, raw, md):
 
 
 def option_page(con, page, raw, md, kind, cls):
-    for title, text in sections(md, 3) or sections(md, 2):
+    for title, text in sections(md, 3) or sections(md, 2) or sections(md, 6):
         pre = re.search(r"Prerequisites?:\s*([^*\n]+?)(?:Item:|\*|$)", text)
         lvl = re.search(r"(\d+)(?:st|nd|rd|th)[- ]level", pre.group(1)) if pre else None
         upsert(con, "class_option", {**common_row(page, title, text, ["Player's Handbook"]), "kind": kind,
@@ -482,6 +517,8 @@ def main() -> int:
                 option_page(con, page, raw, md, *OPTION_PAGES[page])
             elif not cat and page in CLASSES:
                 class_page(con, page, raw, md)
+                if page == "blood-hunter":
+                    crimson_rites(con, md)
             elif cat in CLASSES:
                 subclass_page(con, page, raw, md)
             elif cat == "spell":

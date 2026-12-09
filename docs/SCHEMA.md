@@ -36,31 +36,31 @@ Books and documents (reserved for per-book ingestion).
 
 Columns: `id`, `abbrev`, `title`, `ruleset`, `content_type`, `license`, `notes`
 
-### `class` (25 rows)
+### `class` (26 rows)
 
 Base classes, one row per ruleset.
 
 Columns: `hit_die`, `primary_ability`, `saving_throws`, `spellcasting`, `casting_ability`, `subclass_level` + the shared columns
 
-### `class_level` (500 rows)
+### `class_level` (520 rows)
 
 Class tables: one row per class, ruleset and level (slots, proficiency bonus, class columns).
 
 Columns: `id`, `class_slug`, `ruleset`, `level`, `prof_bonus`, `features`, `cantrips_known`, `spells_known`, `prepared`, `slots`, `pact_slots`, `pact_slot_level`, `class_specific`
 
-### `class_feature` (1,303 rows)
+### `class_feature` (1,342 rows)
 
 Class and subclass features (subclass_slug NULL = base class).
 
 Columns: `class_slug`, `subclass_slug`, `level` + the shared columns
 
-### `subclass` (135 rows)
+### `subclass` (139 rows)
 
 Subclasses.
 
 Columns: `class_slug`, `flavor` + the shared columns
 
-### `class_option` (129 rows)
+### `class_option` (167 rows)
 
 Pick-lists a class chooses from: invocations, maneuvers, infusions, disciplines...
 
@@ -144,7 +144,7 @@ This documentation.
 
 Columns: `tbl`, `col`, `doc`
 
-### `search_index` (5,317 rows)
+### `search_index` (5,399 rows)
 
 FTS5 over name + text_plain of every content table (kind, slug, ruleset unindexed).
 
