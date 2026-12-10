@@ -434,6 +434,52 @@ def crimson_rites(con, md):
                "AND kind=?", ("crimson-rite",))
 
 
+# Choices listed inside a class or subclass feature ("- **Archery (PHB).** …"), stored as class options.
+# page -> [(feature heading, kind, class_slug)]
+LIST_OPTIONS = {
+    "fighter": [("Fighting Style", "fighting-style", "fighter")],
+    "paladin": [("Fighting Style", "fighting-style", "paladin")],
+    "ranger": [("Fighting Style", "fighting-style", "ranger")],
+    "sorcerer": [("Metamagic", "metamagic", "sorcerer")],
+    "fighter:rune-knight": [("Rune Carver", "rune", "fighter")],
+}
+# The class pages tag these only on the fighter list (or not at all); all are from Tasha's Cauldron.
+TCE_OPTIONS = {"blind fighting", "interception", "superior technique", "thrown weapon fighting", "unarmed fighting",
+               "blessed warrior", "druidic warrior", "seeking spell", "transmuted spell"}
+SRC_ABBR = {"PHB": "Player's Handbook", "TCE": "Tasha's Cauldron of Everything", "XGE": "Xanathar's Guide to Everything"}
+
+
+def list_options(con, page, md):
+    feats = dict(sections(md, 3))
+    for heading, kind, cls in LIST_OPTIONS.get(page, []):
+        text = feats.get(heading, "")
+        items: list[list] = []
+        for b in re.split(r"\n\s*\n(?=- )", text):
+            m = re.match(r"- \*\*(.+?)\.?\*\*\s*(.*)", b.strip(), re.S)
+            if m:
+                items.append([m.group(1).strip().rstrip("."), m.group(2).strip()])
+            elif items and b.strip().startswith("- "):
+                items[-1][1] += "\n\n" + b.strip()[2:].strip()
+        for name, body in items:
+            tag = re.search(r"\s*\(([A-Za-z]+)\)$", name)
+            if tag:
+                if tag.group(1) == "UA" or tag.group(1) not in SRC_ABBR:
+                    report[f"class_option: skipped {tag.group(1)}"] += 1
+                    continue
+                name = name[: tag.start()].strip()
+            src = SRC_ABBR[tag.group(1)] if tag else ("Tasha's Cauldron of Everything" if kind == "rune" or name.lower() in TCE_OPTIONS
+                                                     else "Player's Handbook")
+            m = re.search(r"\s*\((\d+)(?:st|nd|rd|th) Level or Higher\)$", name, re.I)
+            lvl = int(m.group(1)) if m else None
+            name = name[: m.start()].strip() if m else name
+            upsert(con, "class_option", {**common_row(page, name, body, [src]), "kind": kind,
+                                         "slug": f"{kind}-{cls}-{slugify(name)}" if kind == "fighting-style" else f"{kind}-{slugify(name)}",
+                                         "class_slug": cls,
+                                         "prerequisite": (f"Rune Knight" + (f", {lvl}th level" if lvl else "")) if kind == "rune" else None,
+                                         "level_min": lvl},
+                   "AND kind=? AND class_slug=?", (kind, cls), exact=True)
+
+
 def subclass_page(con, page, raw, md):
     sources = sources_of(md)
     if skip(page, sources):
@@ -519,8 +565,10 @@ def main() -> int:
                 class_page(con, page, raw, md)
                 if page == "blood-hunter":
                     crimson_rites(con, md)
+                list_options(con, page, md)
             elif cat in CLASSES:
                 subclass_page(con, page, raw, md)
+                list_options(con, page, md)
             elif cat == "spell":
                 spell(con, page, raw, md)
             elif cat == "spells":
