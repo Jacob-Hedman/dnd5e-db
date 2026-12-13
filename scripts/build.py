@@ -1,5 +1,6 @@
 """Rebuild dnd5e.db from scratch, in order. Nothing is fetched: the wiki pages come from
-sources/wikidot/raw.tar.gz (refresh with 10_crawl_wikidot.py, then re-pack).
+sources/wikidot/raw.tar.gz (2014, refresh with 10_crawl_wikidot.py) and
+sources/wikidot2024/raw.tar.gz (2024, refresh with 12_crawl_wikidot2024.py); re-pack after a crawl.
 
     python3 scripts/build.py
 """
@@ -9,12 +10,12 @@ import tarfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-WIKI = HERE.parent / "sources" / "wikidot"
-# The crawl cache is committed packed; unpack it once.
-if not (WIKI / "raw").is_dir() and (WIKI / "raw.tar.gz").is_file():
-    with tarfile.open(WIKI / "raw.tar.gz") as t:
-        t.extractall(WIKI, filter="data")
-STEPS = ["00_create.py", "01_ingest_srd.py", "11_ingest_wikidot.py", "50_fts.py", "45_schema_doc.py", "60_audit.py"]
+# The crawl caches are committed packed; unpack each once.
+for WIKI in (HERE.parent / "sources" / "wikidot", HERE.parent / "sources" / "wikidot2024"):
+    if not (WIKI / "raw").is_dir() and (WIKI / "raw.tar.gz").is_file():
+        with tarfile.open(WIKI / "raw.tar.gz") as t:
+            t.extractall(WIKI, filter="data")
+STEPS = ["00_create.py", "01_ingest_srd.py", "11_ingest_wikidot.py", "13_ingest_wikidot2024.py", "50_fts.py", "45_schema_doc.py", "60_audit.py"]
 
 for step in STEPS:
     print(f"== {step}", flush=True)
