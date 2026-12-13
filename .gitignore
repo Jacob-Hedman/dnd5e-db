@@ -2,4 +2,5 @@ __pycache__/
 *.pyc
 # The crawl cache is committed packed (sources/wikidot/raw.tar.gz), not as 2,000+ loose files.
 sources/wikidot/raw/
+sources/wikidot2024/raw/
 *.db-journal

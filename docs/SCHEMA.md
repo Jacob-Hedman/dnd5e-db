@@ -48,13 +48,13 @@ Class tables: one row per class, ruleset and level (slots, proficiency bonus, cl
 
 Columns: `id`, `class_slug`, `ruleset`, `level`, `prof_bonus`, `features`, `cantrips_known`, `spells_known`, `prepared`, `slots`, `pact_slots`, `pact_slot_level`, `class_specific`
 
-### `class_feature` (1,342 rows)
+### `class_feature` (1,693 rows)
 
 Class and subclass features (subclass_slug NULL = base class).
 
 Columns: `class_slug`, `subclass_slug`, `level` + the shared columns
 
-### `subclass` (139 rows)
+### `subclass` (205 rows)
 
 Subclasses.
 
@@ -66,37 +66,37 @@ Pick-lists a class chooses from: invocations, maneuvers, infusions, disciplines.
 
 Columns: `kind`, `class_slug`, `prerequisite`, `level_min` + the shared columns
 
-### `species` (198 rows)
+### `species` (226 rows)
 
 Races (2014) and species (2024); subraces / lineages have parent_slug.
 
 Columns: `parent_slug`, `creature_type`, `size`, `speed`, `ability_bonuses`, `darkvision` + the shared columns
 
-### `species_trait` (1,395 rows)
+### `species_trait` (1,512 rows)
 
 Traits of a species or subspecies, in order.
 
 Columns: `id`, `species_slug`, `ruleset`, `name`, `text_md`, `ord`
 
-### `background` (95 rows)
+### `background` (168 rows)
 
 Backgrounds (2024 ones carry ability options and an origin feat).
 
 Columns: `skills`, `tools`, `languages`, `ability_options`, `feat` + the shared columns
 
-### `feat` (122 rows)
+### `feat` (327 rows)
 
 Feats (2024: origin, general, fighting-style, epic-boon).
 
 Columns: `category`, `prerequisite`, `repeatable` + the shared columns
 
-### `spell` (864 rows)
+### `spell` (1,054 rows)
 
 Spells. classes = comma-separated class slugs.
 
 Columns: `level`, `school`, `casting_time`, `range`, `components`, `material`, `duration`, `concentration`, `ritual`, `higher_levels`, `classes` + the shared columns
 
-### `spell_list` (4,671 rows)
+### `spell_list` (5,885 rows)
 
 Which class (and subclass) lists each spell.
 
@@ -144,7 +144,7 @@ This documentation.
 
 Columns: `tbl`, `col`, `doc`
 
-### `search_index` (5,440 rows)
+### `search_index` (6,353 rows)
 
 FTS5 over name + text_plain of every content table (kind, slug, ruleset unindexed).
 

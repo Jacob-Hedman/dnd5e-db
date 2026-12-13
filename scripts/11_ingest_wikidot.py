@@ -319,8 +319,15 @@ def lineage(con, page, raw, md):
         asi = tmap.get("ability score increase") or tmap.get("ability score increases") or ""
         bonuses = [f"{ABILITY[w.lower()]}+{n}" for w, n in
                    re.findall(r"(Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma) score increases? by (\d)", asi)]
-        if not bonuses and re.search(r"increase one score by 2", asi):
-            bonuses = ["any+2", "any+1"]
+        each = re.search(r"((?:(?:Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma)(?:,\s*(?:and\s+)?|\s+and\s+))+(?:Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma)) scores each increase by (\d)", asi)
+        if not bonuses and each:  # "Your Strength, Constitution, and Charisma scores each increase by 1"
+            bonuses = [f"{ABILITY[w.lower()]}+{each.group(2)}" for w in re.findall(r"Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma", each.group(1))]
+        if not bonuses and re.search(r"increase one (?:ability )?score by 2", asi, re.I):
+            bonuses = ["any+2", "any+1"]  # the "+2 and +1, or three +1s" rule; the sheet offers the +2/+1 form
+        elif not bonuses and re.search(r"two different ability scores of your choice increase by 1", asi, re.I):
+            bonuses = ["any+1", "any+1"]
+        elif not bonuses and re.search(r"one ability score of your choice increases by 2", asi, re.I):
+            bonuses = ["any+2"]
         size = re.search(r"\b(Tiny|Small|Medium|Large)\b", tmap.get("size", ""))
         speed = re.search(r"(\d+) feet", tmap.get("speed", "")) or re.search(r"walking speed (?:is|of) (\d+) feet", body)
         ctype = re.search(r"You are an? (\w+)", tmap.get("creature type", tmap.get("type", "")))

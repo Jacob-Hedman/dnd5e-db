@@ -126,6 +126,10 @@ def ingest(con, rs: str) -> dict:
     children = load(rs, "Subraces") or load(rs, "Subspecies")
     for sp in parents:
         bonuses = ",".join(f"{b['ability_score']['index']}+{b['bonus']}" for b in sp.get("ability_bonuses") or [])
+        opt = sp.get("ability_bonus_options") or {}
+        if opt.get("choose"):  # Half-Elf: "two other ability scores of your choice increase by 1"
+            per = (((opt.get("from") or {}).get("options") or [{}])[0]).get("bonus", 1)
+            bonuses = ",".join(filter(None, [bonuses] + [f"any+{per}"] * int(opt["choose"])))
         md = "\n\n".join(x for x in (as_md(sp.get("desc")), as_md(sp.get("age")), as_md(sp.get("size_description")),
                                      as_md(sp.get("language_desc"))) if x)
         insert(con, "species", {
@@ -147,6 +151,10 @@ def ingest(con, rs: str) -> dict:
         owners = idx(t.get("races") or t.get("species")) + idx(t.get("subraces") or t.get("subspecies"))
         for o in owners:
             insert(con, "species_trait", {"species_slug": o, "ruleset": rs, "name": t["name"], "text_md": text_of(t)})
+    if rs == "2024":  # SRD 5.2.1 JSON drops the Wood Elf's level 1 cantrip (Elven Lineages table)
+        for o in ("elf", "elven-lineage-wood-elf"):
+            insert(con, "species_trait", {"species_slug": o, "ruleset": rs, "name": "Wood Elf: Druidcraft",
+                                          "text_md": "You know the Druidcraft cantrip."})
     counts["species"] = con.execute("SELECT COUNT(*) FROM species WHERE ruleset=?", (rs,)).fetchone()[0]
 
     # Backgrounds

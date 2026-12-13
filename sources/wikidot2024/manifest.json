@@ -1,0 +1,4202 @@
+{
+ "background:aberrant-heir": {
+  "bytes": 24000,
+  "fetched": "2026-12-13T15:47:37Z"
+ },
+ "background:acolyte": {
+  "bytes": 23736,
+  "fetched": "2026-12-13T15:47:38Z"
+ },
+ "background:agent-of-the-ninth-quill": {
+  "bytes": 23813,
+  "fetched": "2026-12-13T15:47:39Z"
+ },
+ "background:all": {
+  "bytes": 32447,
+  "fetched": "2026-12-13T15:47:40Z"
+ },
+ "background:archaeologist": {
+  "bytes": 24017,
+  "fetched": "2026-12-13T15:47:41Z"
+ },
+ "background:artisan": {
+  "bytes": 23686,
+  "fetched": "2026-12-13T15:47:43Z"
+ },
+ "background:bejeweled-conclave-spy": {
+  "bytes": 23701,
+  "fetched": "2026-12-13T15:47:44Z"
+ },
+ "background:carouser": {
+  "bytes": 23846,
+  "fetched": "2026-12-13T15:47:45Z"
+ },
+ "background:charlatan": {
+  "bytes": 23615,
+  "fetched": "2026-12-13T15:47:46Z"
+ },
+ "background:chondathan-freebooter": {
+  "bytes": 23980,
+  "fetched": "2026-12-13T15:47:47Z"
+ },
+ "background:cosmic-dawn-experiment": {
+  "bytes": 23808,
+  "fetched": "2026-12-13T15:47:49Z"
+ },
+ "background:covenant-of-the-grave-recruit": {
+  "bytes": 23687,
+  "fetched": "2026-12-13T15:47:50Z"
+ },
+ "background:criminal": {
+  "bytes": 23596,
+  "fetched": "2026-12-13T15:47:51Z"
+ },
+ "background:crucible-storm-chaser": {
+  "bytes": 23688,
+  "fetched": "2026-12-13T15:47:52Z"
+ },
+ "background:dead-magic-dweller": {
+  "bytes": 23963,
+  "fetched": "2026-12-13T15:47:53Z"
+ },
+ "background:discredited-neural-tuner": {
+  "bytes": 21344,
+  "fetched": "2026-12-13T15:47:54Z"
+ },
+ "background:dragon-cultist": {
+  "bytes": 23873,
+  "fetched": "2026-12-13T15:47:55Z"
+ },
+ "background:emerald-enclave-caretaker": {
+  "bytes": 23924,
+  "fetched": "2026-12-13T15:47:57Z"
+ },
+ "background:entertainer": {
+  "bytes": 23699,
+  "fetched": "2026-12-13T15:47:58Z"
+ },
+ "background:fabricated-mind": {
+  "bytes": 23931,
+  "fetched": "2026-12-13T15:47:59Z"
+ },
+ "background:familiar-trainer": {
+  "bytes": 23820,
+  "fetched": "2026-12-13T15:48:00Z"
+ },
+ "background:farmer": {
+  "bytes": 23529,
+  "fetched": "2026-12-13T15:48:01Z"
+ },
+ "background:flaming-fist-mercenary": {
+  "bytes": 23860,
+  "fetched": "2026-12-13T15:48:02Z"
+ },
+ "background:flaming-fist-outcast": {
+  "bytes": 23942,
+  "fetched": "2026-12-13T15:48:04Z"
+ },
+ "background:genie-touched": {
+  "bytes": 23862,
+  "fetched": "2026-12-13T15:48:05Z"
+ },
+ "background:guard": {
+  "bytes": 23642,
+  "fetched": "2026-12-13T15:48:06Z"
+ },
+ "background:guide": {
+  "bytes": 23771,
+  "fetched": "2026-12-13T15:48:07Z"
+ },
+ "background:guild-debtor": {
+  "bytes": 23830,
+  "fetched": "2026-12-13T15:48:08Z"
+ },
+ "background:harper": {
+  "bytes": 23797,
+  "fetched": "2026-12-13T15:48:09Z"
+ },
+ "background:haunted-one": {
+  "bytes": 23850,
+  "fetched": "2026-12-13T15:48:11Z"
+ },
+ "background:hermit": {
+  "bytes": 23678,
+  "fetched": "2026-12-13T15:48:12Z"
+ },
+ "background:horizon-weaver-initiate": {
+  "bytes": 23714,
+  "fetched": "2026-12-13T15:48:13Z"
+ },
+ "background:house-agent": {
+  "bytes": 23825,
+  "fetched": "2026-12-13T15:48:14Z"
+ },
+ "background:house-cannith-heir": {
+  "bytes": 23988,
+  "fetched": "2026-12-13T15:48:15Z"
+ },
+ "background:house-deneith-heir": {
+  "bytes": 23936,
+  "fetched": "2026-12-13T15:48:16Z"
+ },
+ "background:house-ghallanda-heir": {
+  "bytes": 23975,
+  "fetched": "2026-12-13T15:48:18Z"
+ },
+ "background:house-jorasco-heir": {
+  "bytes": 23946,
+  "fetched": "2026-12-13T15:48:19Z"
+ },
+ "background:house-kundarak-heir": {
+  "bytes": 23873,
+  "fetched": "2026-12-13T15:48:21Z"
+ },
+ "background:house-lyrandar-heir": {
+  "bytes": 24120,
+  "fetched": "2026-12-13T15:48:22Z"
+ },
+ "background:house-medani-heir": {
+  "bytes": 23908,
+  "fetched": "2026-12-13T15:48:23Z"
+ },
+ "background:house-orien-heir": {
+  "bytes": 24012,
+  "fetched": "2026-12-13T15:48:24Z"
+ },
+ "background:house-phiarlan-heir": {
+  "bytes": 23765,
+  "fetched": "2026-12-13T15:48:25Z"
+ },
+ "background:house-sivis-heir": {
+  "bytes": 24050,
+  "fetched": "2026-12-13T15:48:27Z"
+ },
+ "background:house-tharashk-heir": {
+  "bytes": 23896,
+  "fetched": "2026-12-13T15:48:28Z"
+ },
+ "background:house-thuranni-heir": {
+  "bytes": 23913,
+  "fetched": "2026-12-13T15:48:29Z"
+ },
+ "background:house-vadalis-heir": {
+  "bytes": 23857,
+  "fetched": "2026-12-13T15:48:30Z"
+ },
+ "background:ice-fisher": {
+  "bytes": 23885,
+  "fetched": "2026-12-13T15:48:31Z"
+ },
+ "background:inquisitive": {
+  "bytes": 23827,
+  "fetched": "2026-12-13T15:48:32Z"
+ },
+ "background:investigator": {
+  "bytes": 23762,
+  "fetched": "2026-12-13T15:48:33Z"
+ },
+ "background:knight-of-the-gauntlet": {
+  "bytes": 23998,
+  "fetched": "2026-12-13T15:48:35Z"
+ },
+ "background:link-collection": {
+  "bytes": 23649,
+  "fetched": "2026-12-13T15:48:36Z"
+ },
+ "background:lords-alliance-vassal": {
+  "bytes": 23986,
+  "fetched": "2026-12-13T15:48:37Z"
+ },
+ "background:lorwyn-expert": {
+  "bytes": 23867,
+  "fetched": "2026-12-13T15:48:38Z"
+ },
+ "background:merchant": {
+  "bytes": 23724,
+  "fetched": "2026-12-13T15:48:39Z"
+ },
+ "background:mist-wanderer": {
+  "bytes": 23877,
+  "fetched": "2026-12-13T15:48:40Z"
+ },
+ "background:moonwell-pilgrim": {
+  "bytes": 23886,
+  "fetched": "2026-12-13T15:48:42Z"
+ },
+ "background:mulhorandi-tomb-raider": {
+  "bytes": 23923,
+  "fetched": "2026-12-13T15:48:43Z"
+ },
+ "background:mutated-commuter": {
+  "bytes": 24291,
+  "fetched": "2026-12-13T15:48:44Z"
+ },
+ "background:mythalkeeper": {
+  "bytes": 23847,
+  "fetched": "2026-12-13T15:48:45Z"
+ },
+ "background:noble": {
+  "bytes": 23647,
+  "fetched": "2026-12-13T15:48:46Z"
+ },
+ "background:pact-seeker": {
+  "bytes": 23750,
+  "fetched": "2026-12-13T15:48:47Z"
+ },
+ "background:phantasmic-circus-trouper": {
+  "bytes": 23708,
+  "fetched": "2026-12-13T15:48:49Z"
+ },
+ "background:purple-dragon-squire": {
+  "bytes": 23860,
+  "fetched": "2026-12-13T15:48:50Z"
+ },
+ "background:rashemi-wanderer": {
+  "bytes": 23770,
+  "fetched": "2026-12-13T15:48:51Z"
+ },
+ "background:reconstructed-runaway": {
+  "bytes": 24123,
+  "fetched": "2026-12-13T15:48:52Z"
+ },
+ "background:sage": {
+  "bytes": 23649,
+  "fetched": "2026-12-13T15:48:53Z"
+ },
+ "background:sailor": {
+  "bytes": 23527,
+  "fetched": "2026-12-13T15:48:54Z"
+ },
+ "background:scribe": {
+  "bytes": 23813,
+  "fetched": "2026-12-13T15:48:56Z"
+ },
+ "background:seer-apprentice": {
+  "bytes": 23696,
+  "fetched": "2026-12-13T15:48:57Z"
+ },
+ "background:shadowmasters-exile": {
+  "bytes": 23894,
+  "fetched": "2026-12-13T15:48:58Z"
+ },
+ "background:shadowmoor-expert": {
+  "bytes": 23940,
+  "fetched": "2026-12-13T15:48:59Z"
+ },
+ "background:soldier": {
+  "bytes": 23715,
+  "fetched": "2026-12-13T15:49:00Z"
+ },
+ "background:spellfire-initiate": {
+  "bytes": 23680,
+  "fetched": "2026-12-13T15:49:01Z"
+ },
+ "background:spirit-medium": {
+  "bytes": 23887,
+  "fetched": "2026-12-13T15:49:03Z"
+ },
+ "background:vampire-devotee": {
+  "bytes": 23850,
+  "fetched": "2026-12-13T15:49:04Z"
+ },
+ "background:vampire-survivor": {
+  "bytes": 23798,
+  "fetched": "2026-12-13T15:49:05Z"
+ },
+ "background:ward-of-the-sheltering-hands": {
+  "bytes": 23795,
+  "fetched": "2026-12-13T15:49:06Z"
+ },
+ "background:wayfarer": {
+  "bytes": 23644,
+  "fetched": "2026-12-13T15:49:07Z"
+ },
+ "background:zhentarim-mercenary": {
+  "bytes": 23985,
+  "fetched": "2026-12-13T15:49:08Z"
+ },
+ "barbarian:berserker": {
+  "bytes": 24828,
+  "fetched": "2026-12-13T15:49:10Z"
+ },
+ "barbarian:main": {
+  "bytes": 40343,
+  "fetched": "2026-12-13T15:49:11Z"
+ },
+ "barbarian:path-of-the-berserker": {
+  "bytes": 24828,
+  "fetched": "2026-12-13T15:49:12Z"
+ },
+ "barbarian:path-of-the-elements": {
+  "bytes": 26882,
+  "fetched": "2026-12-13T15:49:13Z"
+ },
+ "barbarian:path-of-the-spiritual-guardian": {
+  "bytes": 25610,
+  "fetched": "2026-12-13T15:49:14Z"
+ },
+ "barbarian:path-of-the-wild-heart": {
+  "bytes": 25613,
+  "fetched": "2026-12-13T15:49:15Z"
+ },
+ "barbarian:path-of-the-world-tree": {
+  "bytes": 25509,
+  "fetched": "2026-12-13T15:49:17Z"
+ },
+ "barbarian:path-of-the-zealot": {
+  "bytes": 25634,
+  "fetched": "2026-12-13T15:49:18Z"
+ },
+ "barbarian:wild-heart": {
+  "bytes": 25613,
+  "fetched": "2026-12-13T15:49:19Z"
+ },
+ "barbarian:wildheart": {
+  "bytes": 25613,
+  "fetched": "2026-12-13T15:49:20Z"
+ },
+ "barbarian:world-tree": {
+  "bytes": 25509,
+  "fetched": "2026-12-13T15:49:25Z"
+ },
+ "barbarian:zealot": {
+  "bytes": 25634,
+  "fetched": "2026-12-13T15:49:28Z"
+ },
+ "bard:college-of-dance": {
+  "bytes": 25550,
+  "fetched": "2026-12-13T15:49:29Z"
+ },
+ "bard:college-of-glamour": {
+  "bytes": 26153,
+  "fetched": "2026-12-13T15:49:30Z"
+ },
+ "bard:college-of-lore": {
+  "bytes": 25005,
+  "fetched": "2026-12-13T15:49:33Z"
+ },
+ "bard:college-of-spirits": {
+  "bytes": 29739,
+  "fetched": "2026-12-13T15:49:37Z"
+ },
+ "bard:college-of-the-moon": {
+  "bytes": 26196,
+  "fetched": "2026-12-13T15:49:38Z"
+ },
+ "bard:college-of-valor": {
+  "bytes": 24837,
+  "fetched": "2026-12-13T15:49:40Z"
+ },
+ "bard:dance": {
+  "bytes": 25550,
+  "fetched": "2026-12-13T15:49:41Z"
+ },
+ "bard:glamour": {
+  "bytes": 26153,
+  "fetched": "2026-12-13T15:49:43Z"
+ },
+ "bard:lore": {
+  "bytes": 25005,
+  "fetched": "2026-12-13T15:49:44Z"
+ },
+ "bard:main": {
+  "bytes": 39472,
+  "fetched": "2026-12-13T15:49:46Z"
+ },
+ "bard:spell-list": {
+  "bytes": 62802,
+  "fetched": "2026-12-13T15:49:47Z"
+ },
+ "bard:valor": {
+  "bytes": 24837,
+  "fetched": "2026-12-13T15:49:48Z"
+ },
+ "cleric:arcana-domain": {
+  "bytes": 26464,
+  "fetched": "2026-12-13T15:49:49Z"
+ },
+ "cleric:grave-domain": {
+  "bytes": 27588,
+  "fetched": "2026-12-13T15:49:50Z"
+ },
+ "cleric:knowledge-domain": {
+  "bytes": 26345,
+  "fetched": "2026-12-13T15:49:51Z"
+ },
+ "cleric:life": {
+  "bytes": 25934,
+  "fetched": "2026-12-13T15:49:53Z"
+ },
+ "cleric:life-domain": {
+  "bytes": 25934,
+  "fetched": "2026-12-13T15:49:54Z"
+ },
+ "cleric:light": {
+  "bytes": 26521,
+  "fetched": "2026-12-13T15:49:55Z"
+ },
+ "cleric:light-domain": {
+  "bytes": 26521,
+  "fetched": "2026-12-13T15:49:56Z"
+ },
+ "cleric:main": {
+  "bytes": 40502,
+  "fetched": "2026-12-13T15:49:57Z"
+ },
+ "cleric:shadow-domain": {
+  "bytes": 26285,
+  "fetched": "2026-12-13T15:49:59Z"
+ },
+ "cleric:spell-list": {
+  "bytes": 56443,
+  "fetched": "2026-12-13T15:50:00Z"
+ },
+ "cleric:trickery": {
+  "bytes": 26878,
+  "fetched": "2026-12-13T15:50:01Z"
+ },
+ "cleric:trickery-domain": {
+  "bytes": 26878,
+  "fetched": "2026-12-13T15:50:02Z"
+ },
+ "cleric:war": {
+  "bytes": 25946,
+  "fetched": "2026-12-13T15:50:04Z"
+ },
+ "cleric:war-domain": {
+  "bytes": 25946,
+  "fetched": "2026-12-13T15:50:06Z"
+ },
+ "druid:circle-of-the-land": {
+  "bytes": 28292,
+  "fetched": "2026-12-13T15:50:07Z"
+ },
+ "druid:circle-of-the-moon": {
+  "bytes": 26441,
+  "fetched": "2026-12-13T15:50:09Z"
+ },
+ "druid:circle-of-the-sea": {
+  "bytes": 26141,
+  "fetched": "2026-12-13T15:50:10Z"
+ },
+ "druid:circle-of-the-stars": {
+  "bytes": 27784,
+  "fetched": "2026-12-13T15:50:11Z"
+ },
+ "druid:circle-of-vermin": {
+  "bytes": 28600,
+  "fetched": "2026-12-13T15:50:12Z"
+ },
+ "druid:land": {
+  "bytes": 28292,
+  "fetched": "2026-12-13T15:50:13Z"
+ },
+ "druid:main": {
+  "bytes": 43028,
+  "fetched": "2026-12-13T15:50:15Z"
+ },
+ "druid:moon": {
+  "bytes": 26441,
+  "fetched": "2026-12-13T15:50:16Z"
+ },
+ "druid:sea": {
+  "bytes": 26141,
+  "fetched": "2026-12-13T15:50:17Z"
+ },
+ "druid:spell-list": {
+  "bytes": 61995,
+  "fetched": "2026-12-13T15:50:18Z"
+ },
+ "druid:stars": {
+  "bytes": 27784,
+  "fetched": "2026-12-13T15:50:19Z"
+ },
+ "feat:aberrant-anatomy": {
+  "bytes": 23795,
+  "fetched": "2026-12-13T15:50:21Z"
+ },
+ "feat:aberrant-dragonmark": {
+  "bytes": 24328,
+  "fetched": "2026-12-13T15:50:22Z"
+ },
+ "feat:ability-score-improvement": {
+  "bytes": 23265,
+  "fetched": "2026-12-13T15:50:23Z"
+ },
+ "feat:abjuration-adept": {
+  "bytes": 24283,
+  "fetched": "2026-12-13T15:50:24Z"
+ },
+ "feat:actor": {
+  "bytes": 23553,
+  "fetched": "2026-12-13T15:50:25Z"
+ },
+ "feat:alert": {
+  "bytes": 23298,
+  "fetched": "2026-12-13T15:50:26Z"
+ },
+ "feat:all": {
+  "bytes": 49302,
+  "fetched": "2026-12-13T15:50:27Z"
+ },
+ "feat:arathi-heritage": {
+  "bytes": 23471,
+  "fetched": "2026-12-13T15:50:29Z"
+ },
+ "feat:arcane-artist": {
+  "bytes": 23485,
+  "fetched": "2026-12-13T15:50:30Z"
+ },
+ "feat:arcane-eloquence": {
+  "bytes": 23404,
+  "fetched": "2026-12-13T15:50:31Z"
+ },
+ "feat:arcane-infiltrator": {
+  "bytes": 23451,
+  "fetched": "2026-12-13T15:50:32Z"
+ },
+ "feat:arcane-omens": {
+  "bytes": 23593,
+  "fetched": "2026-12-13T15:50:34Z"
+ },
+ "feat:arcane-overload": {
+  "bytes": 23455,
+  "fetched": "2026-12-13T15:50:35Z"
+ },
+ "feat:arcane-safeguard": {
+  "bytes": 23632,
+  "fetched": "2026-12-13T15:50:36Z"
+ },
+ "feat:arcane-undertaker": {
+  "bytes": 23673,
+  "fetched": "2026-12-13T15:50:37Z"
+ },
+ "feat:arcane-warrior": {
+  "bytes": 23394,
+  "fetched": "2026-12-13T15:50:38Z"
+ },
+ "feat:archery": {
+  "bytes": 23040,
+  "fetched": "2026-12-13T15:50:39Z"
+ },
+ "feat:athlete": {
+  "bytes": 23425,
+  "fetched": "2026-12-13T15:50:41Z"
+ },
+ "feat:blind-fighting": {
+  "bytes": 23054,
+  "fetched": "2026-12-13T15:50:42Z"
+ },
+ "feat:bloodlust": {
+  "bytes": 23756,
+  "fetched": "2026-12-13T15:50:43Z"
+ },
+ "feat:bomber": {
+  "bytes": 23457,
+  "fetched": "2026-12-13T15:50:44Z"
+ },
+ "feat:boon-of-blazing-dawn": {
+  "bytes": 23769,
+  "fetched": "2026-12-13T15:50:45Z"
+ },
+ "feat:boon-of-bloodshed": {
+  "bytes": 25759,
+  "fetched": "2026-12-13T15:50:46Z"
+ },
+ "feat:boon-of-bountiful-health": {
+  "bytes": 23583,
+  "fetched": "2026-12-13T15:50:48Z"
+ },
+ "feat:boon-of-combat-prowess": {
+  "bytes": 23371,
+  "fetched": "2026-12-13T15:50:49Z"
+ },
+ "feat:boon-of-communication": {
+  "bytes": 23677,
+  "fetched": "2026-12-13T15:50:50Z"
+ },
+ "feat:boon-of-desperate-resilience": {
+  "bytes": 23425,
+  "fetched": "2026-12-13T15:50:51Z"
+ },
+ "feat:boon-of-dimensional-travel": {
+  "bytes": 23382,
+  "fetched": "2026-12-13T15:50:53Z"
+ },
+ "feat:boon-of-energy-resistance": {
+  "bytes": 23944,
+  "fetched": "2026-12-13T15:50:54Z"
+ },
+ "feat:boon-of-erupting-spellpower": {
+  "bytes": 23655,
+  "fetched": "2026-12-13T15:50:55Z"
+ },
+ "feat:boon-of-exquisite-radiance": {
+  "bytes": 23629,
+  "fetched": "2026-12-13T15:50:56Z"
+ },
+ "feat:boon-of-fate": {
+  "bytes": 23457,
+  "fetched": "2026-12-13T15:50:57Z"
+ },
+ "feat:boon-of-fluid-forms": {
+  "bytes": 24401,
+  "fetched": "2026-12-13T15:50:58Z"
+ },
+ "feat:boon-of-fortitude": {
+  "bytes": 23475,
+  "fetched": "2026-12-13T15:51:00Z"
+ },
+ "feat:boon-of-fortune-s-favor": {
+  "bytes": 23479,
+  "fetched": "2026-12-13T15:51:01Z"
+ },
+ "feat:boon-of-irresistible-offense": {
+  "bytes": 23596,
+  "fetched": "2026-12-13T15:51:02Z"
+ },
+ "feat:boon-of-looming-shadows": {
+  "bytes": 23514,
+  "fetched": "2026-12-13T15:51:03Z"
+ },
+ "feat:boon-of-magic-school-mastery": {
+  "bytes": 24209,
+  "fetched": "2026-12-13T15:51:04Z"
+ },
+ "feat:boon-of-misty-escape": {
+  "bytes": 23841,
+  "fetched": "2026-12-13T15:51:06Z"
+ },
+ "feat:boon-of-poison-mastery": {
+  "bytes": 23580,
+  "fetched": "2026-12-13T15:51:08Z"
+ },
+ "feat:boon-of-recovery": {
+  "bytes": 23696,
+  "fetched": "2026-12-13T15:51:09Z"
+ },
+ "feat:boon-of-revelry": {
+  "bytes": 23979,
+  "fetched": "2026-12-13T15:51:10Z"
+ },
+ "feat:boon-of-siberys": {
+  "bytes": 25043,
+  "fetched": "2026-12-13T15:51:11Z"
+ },
+ "feat:boon-of-skill": {
+  "bytes": 23340,
+  "fetched": "2026-12-13T15:51:12Z"
+ },
+ "feat:boon-of-speed": {
+  "bytes": 23355,
+  "fetched": "2026-12-13T15:51:13Z"
+ },
+ "feat:boon-of-spell-recall": {
+  "bytes": 23382,
+  "fetched": "2026-12-13T15:51:15Z"
+ },
+ "feat:boon-of-terror": {
+  "bytes": 23974,
+  "fetched": "2026-12-13T15:51:16Z"
+ },
+ "feat:boon-of-the-bright-sun": {
+  "bytes": 23820,
+  "fetched": "2026-12-13T15:51:17Z"
+ },
+ "feat:boon-of-the-furious-storm": {
+  "bytes": 23644,
+  "fetched": "2026-12-13T15:51:18Z"
+ },
+ "feat:boon-of-the-iron-mind": {
+  "bytes": 23444,
+  "fetched": "2026-12-13T15:51:19Z"
+ },
+ "feat:boon-of-the-night-spirit": {
+  "bytes": 23578,
+  "fetched": "2026-12-13T15:51:20Z"
+ },
+ "feat:boon-of-the-soul-drinker": {
+  "bytes": 23613,
+  "fetched": "2026-12-13T15:51:22Z"
+ },
+ "feat:boon-of-truesight": {
+  "bytes": 23246,
+  "fetched": "2026-12-13T15:51:23Z"
+ },
+ "feat:charger": {
+  "bytes": 23658,
+  "fetched": "2026-12-13T15:51:24Z"
+ },
+ "feat:chef": {
+  "bytes": 23991,
+  "fetched": "2026-12-13T15:51:25Z"
+ },
+ "feat:child-of-the-sea": {
+  "bytes": 23315,
+  "fetched": "2026-12-13T15:51:26Z"
+ },
+ "feat:child-of-the-sun": {
+  "bytes": 23784,
+  "fetched": "2026-12-13T15:51:27Z"
+ },
+ "feat:clearcasting": {
+  "bytes": 23444,
+  "fetched": "2026-12-13T15:51:28Z"
+ },
+ "feat:cloying-mists": {
+  "bytes": 23862,
+  "fetched": "2026-12-13T15:51:30Z"
+ },
+ "feat:cold-caster": {
+  "bytes": 23735,
+  "fetched": "2026-12-13T15:51:31Z"
+ },
+ "feat:conjuration-adept": {
+  "bytes": 24309,
+  "fetched": "2026-12-13T15:51:32Z"
+ },
+ "feat:crafter": {
+  "bytes": 24219,
+  "fetched": "2026-12-13T15:51:33Z"
+ },
+ "feat:crossbow-expert": {
+  "bytes": 23840,
+  "fetched": "2026-12-13T15:51:34Z"
+ },
+ "feat:crusher": {
+  "bytes": 23520,
+  "fetched": "2026-12-13T15:51:35Z"
+ },
+ "feat:cult-of-the-dragon-initiate": {
+  "bytes": 24094,
+  "fetched": "2026-12-13T15:51:37Z"
+ },
+ "feat:defense": {
+  "bytes": 23062,
+  "fetched": "2026-12-13T15:51:38Z"
+ },
+ "feat:defensive-duelist": {
+  "bytes": 23474,
+  "fetched": "2026-12-13T15:51:39Z"
+ },
+ "feat:delicious-pain": {
+  "bytes": 23533,
+  "fetched": "2026-12-13T15:51:40Z"
+ },
+ "feat:divination-adept": {
+  "bytes": 24430,
+  "fetched": "2026-12-13T15:51:41Z"
+ },
+ "feat:dragonscarred": {
+  "bytes": 23698,
+  "fetched": "2026-12-13T15:51:42Z"
+ },
+ "feat:dual-wielder": {
+  "bytes": 23717,
+  "fetched": "2026-12-13T15:51:43Z"
+ },
+ "feat:dueling": {
+  "bytes": 23097,
+  "fetched": "2026-12-13T15:51:45Z"
+ },
+ "feat:durable": {
+  "bytes": 23337,
+  "fetched": "2026-12-13T15:51:46Z"
+ },
+ "feat:echoing-soul": {
+  "bytes": 23945,
+  "fetched": "2026-12-13T15:51:47Z"
+ },
+ "feat:elemental-adept": {
+  "bytes": 23652,
+  "fetched": "2026-12-13T15:51:48Z"
+ },
+ "feat:elemental-familiar": {
+  "bytes": 24244,
+  "fetched": "2026-12-13T15:51:49Z"
+ },
+ "feat:elusive-brawler": {
+  "bytes": 23282,
+  "fetched": "2026-12-13T15:51:50Z"
+ },
+ "feat:elysium-diplomat": {
+  "bytes": 23761,
+  "fetched": "2026-12-13T15:51:52Z"
+ },
+ "feat:emerald-enclave-fledgling": {
+  "bytes": 23780,
+  "fetched": "2026-12-13T15:51:53Z"
+ },
+ "feat:enchantment-adept": {
+  "bytes": 24315,
+  "fetched": "2026-12-13T15:51:54Z"
+ },
+ "feat:enclave-magic": {
+  "bytes": 23931,
+  "fetched": "2026-12-13T15:51:55Z"
+ },
+ "feat:enveloping-mist": {
+  "bytes": 23795,
+  "fetched": "2026-12-13T15:51:56Z"
+ },
+ "feat:evocation-adept": {
+  "bytes": 24267,
+  "fetched": "2026-12-13T15:51:57Z"
+ },
+ "feat:fairy-trickster": {
+  "bytes": 23892,
+  "fetched": "2026-12-13T15:51:58Z"
+ },
+ "feat:familiar-friend": {
+  "bytes": 24019,
+  "fetched": "2026-12-13T15:52:00Z"
+ },
+ "feat:fey-pact": {
+  "bytes": 26116,
+  "fetched": "2026-12-13T15:52:01Z"
+ },
+ "feat:fey-sentinel": {
+  "bytes": 24346,
+  "fetched": "2026-12-13T15:52:02Z"
+ },
+ "feat:fey-tormentor": {
+  "bytes": 26386,
+  "fetched": "2026-12-13T15:52:03Z"
+ },
+ "feat:fey-touched": {
+  "bytes": 23789,
+  "fetched": "2026-12-13T15:52:04Z"
+ },
+ "feat:fingers-of-frost": {
+  "bytes": 23485,
+  "fetched": "2026-12-13T15:52:05Z"
+ },
+ "feat:fists-of-fury": {
+  "bytes": 23575,
+  "fetched": "2026-12-13T15:52:06Z"
+ },
+ "feat:gathered-whispers": {
+  "bytes": 24471,
+  "fetched": "2026-12-13T15:52:08Z"
+ },
+ "feat:genie-magic": {
+  "bytes": 23764,
+  "fetched": "2026-12-13T15:52:09Z"
+ },
+ "feat:grappler": {
+  "bytes": 23625,
+  "fetched": "2026-12-13T15:52:10Z"
+ },
+ "feat:great-weapon-fighting": {
+  "bytes": 23274,
+  "fetched": "2026-12-13T15:52:11Z"
+ },
+ "feat:great-weapon-master": {
+  "bytes": 23625,
+  "fetched": "2026-12-13T15:52:12Z"
+ },
+ "feat:greater-aberrant-mark": {
+  "bytes": 24047,
+  "fetched": "2026-12-13T15:52:13Z"
+ },
+ "feat:greater-mark-of-detection": {
+  "bytes": 23657,
+  "fetched": "2026-12-13T15:52:15Z"
+ },
+ "feat:greater-mark-of-finding": {
+  "bytes": 23771,
+  "fetched": "2026-12-13T15:52:16Z"
+ },
+ "feat:greater-mark-of-handling": {
+  "bytes": 24169,
+  "fetched": "2026-12-13T15:52:17Z"
+ },
+ "feat:greater-mark-of-healing": {
+  "bytes": 23924,
+  "fetched": "2026-12-13T15:52:18Z"
+ },
+ "feat:greater-mark-of-hospitality": {
+  "bytes": 24042,
+  "fetched": "2026-12-13T15:52:19Z"
+ },
+ "feat:greater-mark-of-making": {
+  "bytes": 23654,
+  "fetched": "2026-12-13T15:52:21Z"
+ },
+ "feat:greater-mark-of-passage": {
+  "bytes": 23828,
+  "fetched": "2026-12-13T15:52:22Z"
+ },
+ "feat:greater-mark-of-scribing": {
+  "bytes": 23996,
+  "fetched": "2026-12-13T15:52:23Z"
+ },
+ "feat:greater-mark-of-sentinel": {
+  "bytes": 23658,
+  "fetched": "2026-12-13T15:52:24Z"
+ },
+ "feat:greater-mark-of-shadow": {
+  "bytes": 23653,
+  "fetched": "2026-12-13T15:52:26Z"
+ },
+ "feat:greater-mark-of-storm": {
+  "bytes": 23673,
+  "fetched": "2026-12-13T15:52:27Z"
+ },
+ "feat:greater-mark-of-warding": {
+  "bytes": 23780,
+  "fetched": "2026-12-13T15:52:28Z"
+ },
+ "feat:harper-agent": {
+  "bytes": 23483,
+  "fetched": "2026-12-13T15:52:29Z"
+ },
+ "feat:harper-teamwork": {
+  "bytes": 23780,
+  "fetched": "2026-12-13T15:52:30Z"
+ },
+ "feat:healer": {
+  "bytes": 23512,
+  "fetched": "2026-12-13T15:52:32Z"
+ },
+ "feat:heavily-armored": {
+  "bytes": 23239,
+  "fetched": "2026-12-13T15:52:33Z"
+ },
+ "feat:heavy-armor-master": {
+  "bytes": 23414,
+  "fetched": "2026-12-13T15:52:34Z"
+ },
+ "feat:hot-streak": {
+  "bytes": 23448,
+  "fetched": "2026-12-13T15:52:35Z"
+ },
+ "feat:illusion-adept": {
+  "bytes": 24454,
+  "fetched": "2026-12-13T15:52:39Z"
+ },
+ "feat:infernal-bulwark": {
+  "bytes": 24490,
+  "fetched": "2026-12-13T15:52:40Z"
+ },
+ "feat:infernal-dragoon": {
+  "bytes": 24553,
+  "fetched": "2026-12-13T15:52:41Z"
+ },
+ "feat:infernal-pact": {
+  "bytes": 23456,
+  "fetched": "2026-12-13T15:52:46Z"
+ },
+ "feat:inscription-adept": {
+  "bytes": 24211,
+  "fetched": "2026-12-13T15:52:47Z"
+ },
+ "feat:inspiring-leader": {
+  "bytes": 23584,
+  "fetched": "2026-12-13T15:52:49Z"
+ },
+ "feat:interception": {
+  "bytes": 23274,
+  "fetched": "2026-12-13T15:52:50Z"
+ },
+ "feat:keen-mind": {
+  "bytes": 23473,
+  "fetched": "2026-12-13T15:52:51Z"
+ },
+ "feat:light-bringer": {
+  "bytes": 24016,
+  "fetched": "2026-12-13T15:52:52Z"
+ },
+ "feat:lightly-armored": {
+  "bytes": 23225,
+  "fetched": "2026-12-13T15:52:53Z"
+ },
+ "feat:link-collection": {
+  "bytes": 27202,
+  "fetched": "2026-12-13T15:52:54Z"
+ },
+ "feat:living-shadow": {
+  "bytes": 24776,
+  "fetched": "2026-12-13T15:52:55Z"
+ },
+ "feat:lordly-resolve": {
+  "bytes": 23986,
+  "fetched": "2026-12-13T15:52:57Z"
+ },
+ "feat:lords-alliance-agent": {
+  "bytes": 23588,
+  "fetched": "2026-12-13T15:52:58Z"
+ },
+ "feat:love-bites": {
+  "bytes": 23542,
+  "fetched": "2026-12-13T15:52:59Z"
+ },
+ "feat:lucky": {
+  "bytes": 23446,
+  "fetched": "2026-12-13T15:53:00Z"
+ },
+ "feat:mage-slayer": {
+  "bytes": 23527,
+  "fetched": "2026-12-13T15:53:01Z"
+ },
+ "feat:magic-connoisseur": {
+  "bytes": 23958,
+  "fetched": "2026-12-13T15:53:02Z"
+ },
+ "feat:magic-initiate": {
+  "bytes": 23981,
+  "fetched": "2026-12-13T15:53:03Z"
+ },
+ "feat:mark-of-detection": {
+  "bytes": 24911,
+  "fetched": "2026-12-13T15:53:05Z"
+ },
+ "feat:mark-of-finding": {
+  "bytes": 24821,
+  "fetched": "2026-12-13T15:53:06Z"
+ },
+ "feat:mark-of-handling": {
+  "bytes": 24996,
+  "fetched": "2026-12-13T15:53:07Z"
+ },
+ "feat:mark-of-healing": {
+  "bytes": 24858,
+  "fetched": "2026-12-13T15:53:08Z"
+ },
+ "feat:mark-of-hospitality": {
+  "bytes": 24978,
+  "fetched": "2026-12-13T15:53:09Z"
+ },
+ "feat:mark-of-making": {
+  "bytes": 24708,
+  "fetched": "2026-12-13T15:53:10Z"
+ },
+ "feat:mark-of-passage": {
+  "bytes": 24690,
+  "fetched": "2026-12-13T15:53:12Z"
+ },
+ "feat:mark-of-scribing": {
+  "bytes": 24853,
+  "fetched": "2026-12-13T15:53:13Z"
+ },
+ "feat:mark-of-sentinel": {
+  "bytes": 24942,
+  "fetched": "2026-12-13T15:53:14Z"
+ },
+ "feat:mark-of-shadow": {
+  "bytes": 24724,
+  "fetched": "2026-12-13T15:53:15Z"
+ },
+ "feat:mark-of-storm": {
+  "bytes": 24830,
+  "fetched": "2026-12-13T15:53:16Z"
+ },
+ "feat:mark-of-warding": {
+  "bytes": 24932,
+  "fetched": "2026-12-13T15:53:17Z"
+ },
+ "feat:martial-weapon-training": {
+  "bytes": 23264,
+  "fetched": "2026-12-13T15:53:19Z"
+ },
+ "feat:medium-armor-master": {
+  "bytes": 23345,
+  "fetched": "2026-12-13T15:53:20Z"
+ },
+ "feat:mist-walker": {
+  "bytes": 24328,
+  "fetched": "2026-12-13T15:53:21Z"
+ },
+ "feat:moderately-armored": {
+  "bytes": 23251,
+  "fetched": "2026-12-13T15:53:22Z"
+ },
+ "feat:mounted-combatant": {
+  "bytes": 23874,
+  "fetched": "2026-12-13T15:53:23Z"
+ },
+ "feat:musician": {
+  "bytes": 23348,
+  "fetched": "2026-12-13T15:53:24Z"
+ },
+ "feat:mythal-touched": {
+  "bytes": 25196,
+  "fetched": "2026-12-13T15:53:25Z"
+ },
+ "feat:necromancy-adept": {
+  "bytes": 24329,
+  "fetched": "2026-12-13T15:53:27Z"
+ },
+ "feat:observant": {
+  "bytes": 23482,
+  "fetched": "2026-12-13T15:53:28Z"
+ },
+ "feat:order-s-resilience": {
+  "bytes": 23701,
+  "fetched": "2026-12-13T15:53:29Z"
+ },
+ "feat:otherworldly-familiar": {
+  "bytes": 23937,
+  "fetched": "2026-12-13T15:53:30Z"
+ },
+ "feat:pack-fighting": {
+  "bytes": 23545,
+  "fetched": "2026-12-13T15:53:31Z"
+ },
+ "feat:piercer": {
+  "bytes": 23503,
+  "fetched": "2026-12-13T15:53:32Z"
+ },
+ "feat:poisoner": {
+  "bytes": 23978,
+  "fetched": "2026-12-13T15:53:33Z"
+ },
+ "feat:polearm-master": {
+  "bytes": 23772,
+  "fetched": "2026-12-13T15:53:35Z"
+ },
+ "feat:portal-jumper": {
+  "bytes": 23469,
+  "fetched": "2026-12-13T15:53:36Z"
+ },
+ "feat:potent-dragonmark": {
+  "bytes": 23799,
+  "fetched": "2026-12-13T15:53:37Z"
+ },
+ "feat:prone-fighting": {
+  "bytes": 23354,
+  "fetched": "2026-12-13T15:53:38Z"
+ },
+ "feat:protection": {
+  "bytes": 23328,
+  "fetched": "2026-12-13T15:53:39Z"
+ },
+ "feat:purple-dragon-commandant": {
+  "bytes": 23804,
+  "fetched": "2026-12-13T15:53:40Z"
+ },
+ "feat:purple-dragon-rook": {
+  "bytes": 23569,
+  "fetched": "2026-12-13T15:53:42Z"
+ },
+ "feat:putrefy": {
+  "bytes": 23465,
+  "fetched": "2026-12-13T15:53:43Z"
+ },
+ "feat:rebuke": {
+  "bytes": 23443,
+  "fetched": "2026-12-13T15:53:44Z"
+ },
+ "feat:resilient": {
+  "bytes": 23271,
+  "fetched": "2026-12-13T15:53:45Z"
+ },
+ "feat:ritual-caster": {
+  "bytes": 23960,
+  "fetched": "2026-12-13T15:53:46Z"
+ },
+ "feat:savage-attacker": {
+  "bytes": 23136,
+  "fetched": "2026-12-13T15:53:47Z"
+ },
+ "feat:second-skin": {
+  "bytes": 24893,
+  "fetched": "2026-12-13T15:53:48Z"
+ },
+ "feat:sentinel": {
+  "bytes": 23495,
+  "fetched": "2026-12-13T15:53:50Z"
+ },
+ "feat:shadow-pact": {
+  "bytes": 23837,
+  "fetched": "2026-12-13T15:53:51Z"
+ },
+ "feat:shadow-touched": {
+  "bytes": 23810,
+  "fetched": "2026-12-13T15:53:52Z"
+ },
+ "feat:shadow-trapper": {
+  "bytes": 23789,
+  "fetched": "2026-12-13T15:53:53Z"
+ },
+ "feat:shadow-weaver": {
+  "bytes": 23974,
+  "fetched": "2026-12-13T15:53:54Z"
+ },
+ "feat:shadowmoor-hexer": {
+  "bytes": 23709,
+  "fetched": "2026-12-13T15:53:55Z"
+ },
+ "feat:sharp-eye": {
+  "bytes": 23331,
+  "fetched": "2026-12-13T15:53:56Z"
+ },
+ "feat:sharpshooter": {
+  "bytes": 23515,
+  "fetched": "2026-12-13T15:53:58Z"
+ },
+ "feat:shield-master": {
+  "bytes": 23879,
+  "fetched": "2026-12-13T15:53:59Z"
+ },
+ "feat:shifting-combatant": {
+  "bytes": 23999,
+  "fetched": "2026-12-13T15:54:00Z"
+ },
+ "feat:skill-expert": {
+  "bytes": 23353,
+  "fetched": "2026-12-13T15:54:01Z"
+ },
+ "feat:skilled": {
+  "bytes": 23063,
+  "fetched": "2026-12-13T15:54:02Z"
+ },
+ "feat:skulker": {
+  "bytes": 23507,
+  "fetched": "2026-12-13T15:54:03Z"
+ },
+ "feat:slasher": {
+  "bytes": 23487,
+  "fetched": "2026-12-13T15:54:04Z"
+ },
+ "feat:soothing-familiar": {
+  "bytes": 23529,
+  "fetched": "2026-12-13T15:54:06Z"
+ },
+ "feat:speedy": {
+  "bytes": 23465,
+  "fetched": "2026-12-13T15:54:07Z"
+ },
+ "feat:spell-resistant": {
+  "bytes": 23685,
+  "fetched": "2026-12-13T15:54:08Z"
+ },
+ "feat:spell-sniper": {
+  "bytes": 23607,
+  "fetched": "2026-12-13T15:54:09Z"
+ },
+ "feat:spell-subterfuge": {
+  "bytes": 23811,
+  "fetched": "2026-12-13T15:54:10Z"
+ },
+ "feat:spellfire-adept": {
+  "bytes": 23685,
+  "fetched": "2026-12-13T15:54:11Z"
+ },
+ "feat:spellfire-spark": {
+  "bytes": 23688,
+  "fetched": "2026-12-13T15:54:13Z"
+ },
+ "feat:stagger-and-sway": {
+  "bytes": 23637,
+  "fetched": "2026-12-13T15:54:14Z"
+ },
+ "feat:street-justice": {
+  "bytes": 23677,
+  "fetched": "2026-12-13T15:54:15Z"
+ },
+ "feat:survivor": {
+  "bytes": 23532,
+  "fetched": "2026-12-13T15:54:16Z"
+ },
+ "feat:symbiotic-being": {
+  "bytes": 24631,
+  "fetched": "2026-12-13T15:54:17Z"
+ },
+ "feat:tactical-combatant": {
+  "bytes": 23898,
+  "fetched": "2026-12-13T15:54:18Z"
+ },
+ "feat:tavern-brawler": {
+  "bytes": 23699,
+  "fetched": "2026-12-13T15:54:19Z"
+ },
+ "feat:telekinetic": {
+  "bytes": 23854,
+  "fetched": "2026-12-13T15:54:21Z"
+ },
+ "feat:telepathic": {
+  "bytes": 23881,
+  "fetched": "2026-12-13T15:54:22Z"
+ },
+ "feat:thrown-weapon-fighting": {
+  "bytes": 23173,
+  "fetched": "2026-12-13T15:54:23Z"
+ },
+ "feat:tireless-reveler": {
+  "bytes": 23315,
+  "fetched": "2026-12-13T15:54:24Z"
+ },
+ "feat:touch-of-death": {
+  "bytes": 23539,
+  "fetched": "2026-12-13T15:54:25Z"
+ },
+ "feat:tough": {
+  "bytes": 23116,
+  "fetched": "2026-12-13T15:54:26Z"
+ },
+ "feat:transmutation-adept": {
+  "bytes": 24276,
+  "fetched": "2026-12-13T15:54:27Z"
+ },
+ "feat:transmuted-anatomy": {
+  "bytes": 23565,
+  "fetched": "2026-12-13T15:54:29Z"
+ },
+ "feat:treacherous-allure": {
+  "bytes": 23758,
+  "fetched": "2026-12-13T15:54:30Z"
+ },
+ "feat:two-weapon-fighting": {
+  "bytes": 23233,
+  "fetched": "2026-12-13T15:54:31Z"
+ },
+ "feat:tyro-of-the-gauntlet": {
+  "bytes": 23537,
+  "fetched": "2026-12-13T15:54:32Z"
+ },
+ "feat:unarmed-fighting": {
+  "bytes": 23408,
+  "fetched": "2026-12-13T15:54:33Z"
+ },
+ "feat:upper-planes-pact": {
+  "bytes": 23824,
+  "fetched": "2026-12-13T15:54:34Z"
+ },
+ "feat:vampire-hunter": {
+  "bytes": 23532,
+  "fetched": "2026-12-13T15:54:35Z"
+ },
+ "feat:vampire-s-plaything": {
+  "bytes": 23920,
+  "fetched": "2026-12-13T15:54:37Z"
+ },
+ "feat:vampire-touched": {
+  "bytes": 23926,
+  "fetched": "2026-12-13T15:54:38Z"
+ },
+ "feat:war-caster": {
+  "bytes": 23745,
+  "fetched": "2026-12-13T15:54:39Z"
+ },
+ "feat:warlike-familiar": {
+  "bytes": 24006,
+  "fetched": "2026-12-13T15:54:40Z"
+ },
+ "feat:watchers": {
+  "bytes": 24186,
+  "fetched": "2026-12-13T15:54:41Z"
+ },
+ "feat:weapon-master": {
+  "bytes": 23423,
+  "fetched": "2026-12-13T15:54:42Z"
+ },
+ "feat:will-to-survive": {
+  "bytes": 23258,
+  "fetched": "2026-12-13T15:54:44Z"
+ },
+ "feat:ysgardian-warrior": {
+  "bytes": 23783,
+  "fetched": "2026-12-13T15:54:45Z"
+ },
+ "feat:zhentarim-ruffian": {
+  "bytes": 23434,
+  "fetched": "2026-12-13T15:54:46Z"
+ },
+ "feat:zhentarim-tactics": {
+  "bytes": 23654,
+  "fetched": "2026-12-13T15:54:47Z"
+ },
+ "fighter:arcane-archer": {
+  "bytes": 32601,
+  "fetched": "2026-12-13T15:54:48Z"
+ },
+ "fighter:banneret": {
+  "bytes": 26311,
+  "fetched": "2026-12-13T15:54:49Z"
+ },
+ "fighter:battle-master": {
+  "bytes": 34151,
+  "fetched": "2026-12-13T15:54:51Z"
+ },
+ "fighter:battlemaster": {
+  "bytes": 34151,
+  "fetched": "2026-12-13T15:54:52Z"
+ },
+ "fighter:champion": {
+  "bytes": 24789,
+  "fetched": "2026-12-13T15:54:53Z"
+ },
+ "fighter:eldritch-knight": {
+  "bytes": 29156,
+  "fetched": "2026-12-13T15:54:54Z"
+ },
+ "fighter:main": {
+  "bytes": 34334,
+  "fetched": "2026-12-13T15:54:55Z"
+ },
+ "fighter:psi-warrior": {
+  "bytes": 28095,
+  "fetched": "2026-12-13T15:54:56Z"
+ },
+ "fighter:sorrow-knight": {
+  "bytes": 30016,
+  "fetched": "2026-12-13T15:54:57Z"
+ },
+ "monk:elements": {
+  "bytes": 26041,
+  "fetched": "2026-12-13T15:54:59Z"
+ },
+ "monk:main": {
+  "bytes": 40282,
+  "fetched": "2026-12-13T15:55:00Z"
+ },
+ "monk:mercy": {
+  "bytes": 25774,
+  "fetched": "2026-12-13T15:55:01Z"
+ },
+ "monk:open-hand": {
+  "bytes": 25246,
+  "fetched": "2026-12-13T15:55:02Z"
+ },
+ "monk:shadow": {
+  "bytes": 25520,
+  "fetched": "2026-12-13T15:55:04Z"
+ },
+ "monk:warrior-of-mercy": {
+  "bytes": 25774,
+  "fetched": "2026-12-13T15:55:05Z"
+ },
+ "monk:warrior-of-shadow": {
+  "bytes": 25520,
+  "fetched": "2026-12-13T15:55:06Z"
+ },
+ "monk:warrior-of-the-elements": {
+  "bytes": 26041,
+  "fetched": "2026-12-13T15:55:07Z"
+ },
+ "monk:warrior-of-the-open-hand": {
+  "bytes": 25246,
+  "fetched": "2026-12-13T15:55:08Z"
+ },
+ "paladin:ancients": {
+  "bytes": 26593,
+  "fetched": "2026-12-13T15:55:09Z"
+ },
+ "paladin:devotion": {
+  "bytes": 26849,
+  "fetched": "2026-12-13T15:55:11Z"
+ },
+ "paladin:glory": {
+  "bytes": 27076,
+  "fetched": "2026-12-13T15:55:12Z"
+ },
+ "paladin:main": {
+  "bytes": 41028,
+  "fetched": "2026-12-13T15:55:13Z"
+ },
+ "paladin:oath-of-devotion": {
+  "bytes": 26849,
+  "fetched": "2026-12-13T15:55:14Z"
+ },
+ "paladin:oath-of-glory": {
+  "bytes": 27076,
+  "fetched": "2026-12-13T15:55:15Z"
+ },
+ "paladin:oath-of-the-ancients": {
+  "bytes": 26593,
+  "fetched": "2026-12-13T15:55:17Z"
+ },
+ "paladin:oath-of-the-ebon-blade": {
+  "bytes": 32624,
+  "fetched": "2026-12-13T15:55:18Z"
+ },
+ "paladin:oath-of-the-holy": {
+  "bytes": 26264,
+  "fetched": "2026-12-13T15:55:19Z"
+ },
+ "paladin:oath-of-the-noble-genies": {
+  "bytes": 28300,
+  "fetched": "2026-12-13T15:55:20Z"
+ },
+ "paladin:oath-of-vengeance": {
+  "bytes": 26480,
+  "fetched": "2026-12-13T15:55:21Z"
+ },
+ "paladin:spell-list": {
+  "bytes": 39961,
+  "fetched": "2026-12-13T15:55:22Z"
+ },
+ "paladin:vengeance": {
+  "bytes": 26480,
+  "fetched": "2026-12-13T15:55:24Z"
+ },
+ "ranger:beast-master": {
+  "bytes": 37285,
+  "fetched": "2026-12-13T15:55:25Z"
+ },
+ "ranger:beastmaster": {
+  "bytes": 37285,
+  "fetched": "2026-12-13T15:55:26Z"
+ },
+ "ranger:demon-hunter": {
+  "bytes": 29492,
+  "fetched": "2026-12-13T15:55:27Z"
+ },
+ "ranger:fey-wanderer": {
+  "bytes": 27176,
+  "fetched": "2026-12-13T15:55:28Z"
+ },
+ "ranger:gloom-stalker": {
+  "bytes": 26254,
+  "fetched": "2026-12-13T15:55:29Z"
+ },
+ "ranger:gloomstalker": {
+  "bytes": 26254,
+  "fetched": "2026-12-13T15:55:31Z"
+ },
+ "ranger:hollow-warden": {
+  "bytes": 27253,
+  "fetched": "2026-12-13T15:55:32Z"
+ },
+ "ranger:hunter": {
+  "bytes": 25320,
+  "fetched": "2026-12-13T15:55:33Z"
+ },
+ "ranger:main": {
+  "bytes": 38046,
+  "fetched": "2026-12-13T15:55:34Z"
+ },
+ "ranger:spell-list": {
+  "bytes": 44343,
+  "fetched": "2026-12-13T15:55:35Z"
+ },
+ "ranger:winter-walker": {
+  "bytes": 27674,
+  "fetched": "2026-12-13T15:55:36Z"
+ },
+ "rogue:arcane-trickster": {
+  "bytes": 28832,
+  "fetched": "2026-12-13T15:55:38Z"
+ },
+ "rogue:assassin": {
+  "bytes": 24841,
+  "fetched": "2026-12-13T15:55:39Z"
+ },
+ "rogue:main": {
+  "bytes": 36415,
+  "fetched": "2026-12-13T15:55:40Z"
+ },
+ "rogue:phantom": {
+  "bytes": 28343,
+  "fetched": "2026-12-13T15:55:41Z"
+ },
+ "rogue:scion-of-the-three": {
+  "bytes": 26519,
+  "fetched": "2026-12-13T15:55:42Z"
+ },
+ "rogue:soul-knife": {
+  "bytes": 28524,
+  "fetched": "2026-12-13T15:55:44Z"
+ },
+ "rogue:soulknife": {
+  "bytes": 28524,
+  "fetched": "2026-12-13T15:55:45Z"
+ },
+ "rogue:swashbuckler": {
+  "bytes": 25589,
+  "fetched": "2026-12-13T15:55:46Z"
+ },
+ "rogue:thief": {
+  "bytes": 25441,
+  "fetched": "2026-12-13T15:55:47Z"
+ },
+ "sorcerer:aberrant": {
+  "bytes": 28061,
+  "fetched": "2026-12-13T15:55:48Z"
+ },
+ "sorcerer:aberrant-mind": {
+  "bytes": 28061,
+  "fetched": "2026-12-13T15:55:50Z"
+ },
+ "sorcerer:aberrant-sorcery": {
+  "bytes": 28061,
+  "fetched": "2026-12-13T15:55:51Z"
+ },
+ "sorcerer:clockwork": {
+  "bytes": 25061,
+  "fetched": "2026-12-13T15:55:52Z"
+ },
+ "sorcerer:clockwork-sorcery": {
+  "bytes": 25061,
+  "fetched": "2026-12-13T15:55:53Z"
+ },
+ "sorcerer:clockwork-soul": {
+  "bytes": 25061,
+  "fetched": "2026-12-13T15:55:54Z"
+ },
+ "sorcerer:draconic": {
+  "bytes": 25951,
+  "fetched": "2026-12-13T15:55:56Z"
+ },
+ "sorcerer:draconic-bloodline": {
+  "bytes": 25951,
+  "fetched": "2026-12-13T15:55:57Z"
+ },
+ "sorcerer:draconic-sorcery": {
+  "bytes": 25951,
+  "fetched": "2026-12-13T15:55:58Z"
+ },
+ "sorcerer:main": {
+  "bytes": 39221,
+  "fetched": "2026-12-13T15:55:59Z"
+ },
+ "sorcerer:metamagic": {
+  "bytes": 27937,
+  "fetched": "2026-12-13T15:56:00Z"
+ },
+ "sorcerer:shadow-sorcery": {
+  "bytes": 26755,
+  "fetched": "2026-12-13T15:56:01Z"
+ },
+ "sorcerer:spell-list": {
+  "bytes": 69606,
+  "fetched": "2026-12-13T15:56:03Z"
+ },
+ "sorcerer:spellfire-sorcery": {
+  "bytes": 27087,
+  "fetched": "2026-12-13T15:56:04Z"
+ },
+ "sorcerer:wild-magic": {
+  "bytes": 31478,
+  "fetched": "2026-12-13T15:56:05Z"
+ },
+ "sorcerer:wild-magic-sorcery": {
+  "bytes": 31478,
+  "fetched": "2026-12-13T15:56:06Z"
+ },
+ "species:aasimar": {
+  "bytes": 25998,
+  "fetched": "2026-12-13T15:56:07Z"
+ },
+ "species:all": {
+  "bytes": 29508,
+  "fetched": "2026-12-13T15:56:09Z"
+ },
+ "species:bariaur": {
+  "bytes": 24309,
+  "fetched": "2026-12-13T15:56:10Z"
+ },
+ "species:boggart": {
+  "bytes": 26385,
+  "fetched": "2026-12-13T15:56:11Z"
+ },
+ "species:changeling": {
+  "bytes": 22370,
+  "fetched": "2026-12-13T15:56:12Z"
+ },
+ "species:dhampir": {
+  "bytes": 25278,
+  "fetched": "2026-12-13T15:56:13Z"
+ },
+ "species:dracthyr": {
+  "bytes": 24471,
+  "fetched": "2026-12-13T15:56:14Z"
+ },
+ "species:draenei": {
+  "bytes": 29924,
+  "fetched": "2026-12-13T15:56:16Z"
+ },
+ "species:dragonborn": {
+  "bytes": 26064,
+  "fetched": "2026-12-13T15:56:17Z"
+ },
+ "species:duskling": {
+  "bytes": 24931,
+  "fetched": "2026-12-13T15:56:18Z"
+ },
+ "species:dwarf": {
+  "bytes": 24901,
+  "fetched": "2026-12-13T15:56:19Z"
+ },
+ "species:dwarf-wow": {
+  "bytes": 28834,
+  "fetched": "2026-12-13T15:56:20Z"
+ },
+ "species:earthen": {
+  "bytes": 25929,
+  "fetched": "2026-12-13T15:56:22Z"
+ },
+ "species:elf": {
+  "bytes": 29991,
+  "fetched": "2026-12-13T15:56:23Z"
+ },
+ "species:elf-wow": {
+  "bytes": 34261,
+  "fetched": "2026-12-13T15:56:24Z"
+ },
+ "species:faerie": {
+  "bytes": 24846,
+  "fetched": "2026-12-13T15:56:25Z"
+ },
+ "species:flamekin": {
+  "bytes": 25043,
+  "fetched": "2026-12-13T15:56:26Z"
+ },
+ "species:forsaken": {
+  "bytes": 25989,
+  "fetched": "2026-12-13T15:56:27Z"
+ },
+ "species:gnome": {
+  "bytes": 25741,
+  "fetched": "2026-12-13T15:56:29Z"
+ },
+ "species:gnome-wow": {
+  "bytes": 28529,
+  "fetched": "2026-12-13T15:56:30Z"
+ },
+ "species:goblin": {
+  "bytes": 28243,
+  "fetched": "2026-12-13T15:56:31Z"
+ },
+ "species:goliath": {
+  "bytes": 25830,
+  "fetched": "2026-12-13T15:56:32Z"
+ },
+ "species:halfling": {
+  "bytes": 26698,
+  "fetched": "2026-12-13T15:56:33Z"
+ },
+ "species:haranir": {
+  "bytes": 25080,
+  "fetched": "2026-12-13T15:56:34Z"
+ },
+ "species:hexblood": {
+  "bytes": 25224,
+  "fetched": "2026-12-13T15:56:35Z"
+ },
+ "species:human": {
+  "bytes": 24171,
+  "fetched": "2026-12-13T15:56:37Z"
+ },
+ "species:human-wow": {
+  "bytes": 28858,
+  "fetched": "2026-12-13T15:56:38Z"
+ },
+ "species:kalashtar": {
+  "bytes": 24646,
+  "fetched": "2026-12-13T15:56:39Z"
+ },
+ "species:khoravar": {
+  "bytes": 25101,
+  "fetched": "2026-12-13T15:56:40Z"
+ },
+ "species:link-collection": {
+  "bytes": 23302,
+  "fetched": "2026-12-13T15:56:41Z"
+ },
+ "species:lorwyn-changeling": {
+  "bytes": 24717,
+  "fetched": "2026-12-13T15:56:42Z"
+ },
+ "species:lupin": {
+  "bytes": 24644,
+  "fetched": "2026-12-13T15:56:44Z"
+ },
+ "species:orc": {
+  "bytes": 24580,
+  "fetched": "2026-12-13T15:56:45Z"
+ },
+ "species:orc-wow": {
+  "bytes": 27794,
+  "fetched": "2026-12-13T15:56:46Z"
+ },
+ "species:pandaren": {
+  "bytes": 27474,
+  "fetched": "2026-12-13T15:56:47Z"
+ },
+ "species:reborn": {
+  "bytes": 24678,
+  "fetched": "2026-12-13T15:56:48Z"
+ },
+ "species:rimekin": {
+  "bytes": 24874,
+  "fetched": "2026-12-13T15:56:49Z"
+ },
+ "species:shifter": {
+  "bytes": 25815,
+  "fetched": "2026-12-13T15:56:51Z"
+ },
+ "species:tauren": {
+  "bytes": 28336,
+  "fetched": "2026-12-13T15:56:52Z"
+ },
+ "species:tiefling": {
+  "bytes": 26690,
+  "fetched": "2026-12-13T15:56:53Z"
+ },
+ "species:troll": {
+  "bytes": 29148,
+  "fetched": "2026-12-13T15:56:54Z"
+ },
+ "species:vulpera": {
+  "bytes": 24618,
+  "fetched": "2026-12-13T15:56:55Z"
+ },
+ "species:warforged": {
+  "bytes": 24738,
+  "fetched": "2026-12-13T15:56:56Z"
+ },
+ "species:worgen": {
+  "bytes": 25670,
+  "fetched": "2026-12-13T15:56:58Z"
+ },
+ "spell:abjuration": {
+  "bytes": 43118,
+  "fetched": "2026-12-13T15:56:59Z"
+ },
+ "spell:abjuration-school": {
+  "bytes": 43118,
+  "fetched": "2026-12-13T15:57:00Z"
+ },
+ "spell:acid-splash": {
+  "bytes": 25762,
+  "fetched": "2026-12-13T15:57:02Z"
+ },
+ "spell:aid": {
+  "bytes": 25870,
+  "fetched": "2026-12-13T15:57:03Z"
+ },
+ "spell:alarm": {
+  "bytes": 26094,
+  "fetched": "2026-12-13T15:57:04Z"
+ },
+ "spell:all": {
+  "bytes": 141430,
+  "fetched": "2026-12-13T15:57:05Z"
+ },
+ "spell:alter-self": {
+  "bytes": 26844,
+  "fetched": "2026-12-13T15:57:06Z"
+ },
+ "spell:alustriel-s-mooncloak": {
+  "bytes": 26300,
+  "fetched": "2026-12-13T15:57:07Z"
+ },
+ "spell:animal-friendship": {
+  "bytes": 25815,
+  "fetched": "2026-12-13T15:57:08Z"
+ },
+ "spell:animal-messenger": {
+  "bytes": 26496,
+  "fetched": "2026-12-13T15:57:10Z"
+ },
+ "spell:animal-shapes": {
+  "bytes": 26359,
+  "fetched": "2026-12-13T15:57:11Z"
+ },
+ "spell:animate-dead": {
+  "bytes": 26915,
+  "fetched": "2026-12-13T15:57:12Z"
+ },
+ "spell:animate-objects": {
+  "bytes": 28444,
+  "fetched": "2026-12-13T15:57:13Z"
+ },
+ "spell:antilife-shell": {
+  "bytes": 25696,
+  "fetched": "2026-12-13T15:57:14Z"
+ },
+ "spell:antimagic-field": {
+  "bytes": 26309,
+  "fetched": "2026-12-13T15:57:15Z"
+ },
+ "spell:antipathy-sympathy": {
+  "bytes": 26901,
+  "fetched": "2026-12-13T15:57:17Z"
+ },
+ "spell:apotheosis": {
+  "bytes": 25926,
+  "fetched": "2026-12-13T15:57:18Z"
+ },
+ "spell:arcane-eye": {
+  "bytes": 25825,
+  "fetched": "2026-12-13T15:57:19Z"
+ },
+ "spell:arcane-gate": {
+  "bytes": 26120,
+  "fetched": "2026-12-13T15:57:20Z"
+ },
+ "spell:arcane-lock": {
+  "bytes": 25793,
+  "fetched": "2026-12-13T15:57:21Z"
+ },
+ "spell:arcane-pulse": {
+  "bytes": 25702,
+  "fetched": "2026-12-13T15:57:22Z"
+ },
+ "spell:arcane-vigor": {
+  "bytes": 25840,
+  "fetched": "2026-12-13T15:57:23Z"
+ },
+ "spell:armor-of-agathys": {
+  "bytes": 25746,
+  "fetched": "2026-12-13T15:57:25Z"
+ },
+ "spell:arms-of-hadar": {
+  "bytes": 25761,
+  "fetched": "2026-12-13T15:57:26Z"
+ },
+ "spell:astral-flood": {
+  "bytes": 26511,
+  "fetched": "2026-12-13T15:57:27Z"
+ },
+ "spell:astral-projection": {
+  "bytes": 26958,
+  "fetched": "2026-12-13T15:57:28Z"
+ },
+ "spell:au": {
+  "bytes": 33692,
+  "fetched": "2026-12-13T15:57:29Z"
+ },
+ "spell:augury": {
+  "bytes": 26300,
+  "fetched": "2026-12-13T15:57:30Z"
+ },
+ "spell:aura-of-evasion": {
+  "bytes": 25983,
+  "fetched": "2026-12-13T15:57:32Z"
+ },
+ "spell:aura-of-life": {
+  "bytes": 25667,
+  "fetched": "2026-12-13T15:57:33Z"
+ },
+ "spell:aura-of-purity": {
+  "bytes": 25692,
+  "fetched": "2026-12-13T15:57:34Z"
+ },
+ "spell:aura-of-vitality": {
+  "bytes": 25668,
+  "fetched": "2026-12-13T15:57:35Z"
+ },
+ "spell:awaken": {
+  "bytes": 26246,
+  "fetched": "2026-12-13T15:57:36Z"
+ },
+ "spell:azure-strike": {
+  "bytes": 25746,
+  "fetched": "2026-12-13T15:57:37Z"
+ },
+ "spell:azure-sweep": {
+  "bytes": 25650,
+  "fetched": "2026-12-13T15:57:38Z"
+ },
+ "spell:backlash": {
+  "bytes": 26111,
+  "fetched": "2026-12-13T15:57:40Z"
+ },
+ "spell:bane": {
+  "bytes": 25829,
+  "fetched": "2026-12-13T15:57:41Z"
+ },
+ "spell:banishing-smite": {
+  "bytes": 25876,
+  "fetched": "2026-12-13T15:57:42Z"
+ },
+ "spell:banishment": {
+  "bytes": 26313,
+  "fetched": "2026-12-13T15:57:43Z"
+ },
+ "spell:bard": {
+  "bytes": 62802,
+  "fetched": "2026-12-13T15:57:44Z"
+ },
+ "spell:barkskin": {
+  "bytes": 25553,
+  "fetched": "2026-12-13T15:57:46Z"
+ },
+ "spell:battle-familiar": {
+  "bytes": 29762,
+  "fetched": "2026-12-13T15:57:47Z"
+ },
+ "spell:beacon-of-hope": {
+  "bytes": 25543,
+  "fetched": "2026-12-13T15:57:48Z"
+ },
+ "spell:beast-sense": {
+  "bytes": 25586,
+  "fetched": "2026-12-13T15:57:49Z"
+ },
+ "spell:befuddlement": {
+  "bytes": 26081,
+  "fetched": "2026-12-13T15:57:50Z"
+ },
+ "spell:bestow-curse": {
+  "bytes": 26491,
+  "fetched": "2026-12-13T15:57:51Z"
+ },
+ "spell:bigby-s-hand": {
+  "bytes": 27418,
+  "fetched": "2026-12-13T15:57:52Z"
+ },
+ "spell:blade-barrier": {
+  "bytes": 25971,
+  "fetched": "2026-12-13T15:57:54Z"
+ },
+ "spell:blade-of-disaster": {
+  "bytes": 26322,
+  "fetched": "2026-12-13T15:57:55Z"
+ },
+ "spell:blade-ward": {
+  "bytes": 25632,
+  "fetched": "2026-12-13T15:57:56Z"
+ },
+ "spell:bless": {
+  "bytes": 25694,
+  "fetched": "2026-12-13T15:57:57Z"
+ },
+ "spell:blight": {
+  "bytes": 25958,
+  "fetched": "2026-12-13T15:57:58Z"
+ },
+ "spell:blinding-smite": {
+  "bytes": 25803,
+  "fetched": "2026-12-13T15:57:59Z"
+ },
+ "spell:blindness-deafness": {
+  "bytes": 25929,
+  "fetched": "2026-12-13T15:58:01Z"
+ },
+ "spell:blink": {
+  "bytes": 26345,
+  "fetched": "2026-12-13T15:58:02Z"
+ },
+ "spell:blistering-scales": {
+  "bytes": 25955,
+  "fetched": "2026-12-13T15:58:03Z"
+ },
+ "spell:blur": {
+  "bytes": 25606,
+  "fetched": "2026-12-13T15:58:04Z"
+ },
+ "spell:bolster-from-death": {
+  "bytes": 26574,
+  "fetched": "2026-12-13T15:58:05Z"
+ },
+ "spell:bonestorm": {
+  "bytes": 25720,
+  "fetched": "2026-12-13T15:58:06Z"
+ },
+ "spell:breath-of-eons": {
+  "bytes": 26015,
+  "fetched": "2026-12-13T15:58:07Z"
+ },
+ "spell:burning-hands": {
+  "bytes": 25778,
+  "fetched": "2026-12-13T15:58:09Z"
+ },
+ "spell:buzzing-bee": {
+  "bytes": 26251,
+  "fetched": "2026-12-13T15:58:10Z"
+ },
+ "spell:cacophonic-shield": {
+  "bytes": 26356,
+  "fetched": "2026-12-13T15:58:11Z"
+ },
+ "spell:call-lightning": {
+  "bytes": 26255,
+  "fetched": "2026-12-13T15:58:12Z"
+ },
+ "spell:calm-emotions": {
+  "bytes": 26068,
+  "fetched": "2026-12-13T15:58:13Z"
+ },
+ "spell:catnap": {
+  "bytes": 26163,
+  "fetched": "2026-12-13T15:58:14Z"
+ },
+ "spell:chain-lightning": {
+  "bytes": 26015,
+  "fetched": "2026-12-13T15:58:16Z"
+ },
+ "spell:chains-of-ice": {
+  "bytes": 25863,
+  "fetched": "2026-12-13T15:58:17Z"
+ },
+ "spell:chaos-nova": {
+  "bytes": 25679,
+  "fetched": "2026-12-13T15:58:18Z"
+ },
+ "spell:charm-monster": {
+  "bytes": 26043,
+  "fetched": "2026-12-13T15:58:19Z"
+ },
+ "spell:charm-person": {
+  "bytes": 26036,
+  "fetched": "2026-12-13T15:58:20Z"
+ },
+ "spell:chill-touch": {
+  "bytes": 25775,
+  "fetched": "2026-12-13T15:58:21Z"
+ },
+ "spell:chilling-fog": {
+  "bytes": 26084,
+  "fetched": "2026-12-13T15:58:23Z"
+ },
+ "spell:chromatic-orb": {
+  "bytes": 26232,
+  "fetched": "2026-12-13T15:58:24Z"
+ },
+ "spell:circle-of-death": {
+  "bytes": 25877,
+  "fetched": "2026-12-13T15:58:25Z"
+ },
+ "spell:circle-of-power": {
+  "bytes": 25889,
+  "fetched": "2026-12-13T15:58:26Z"
+ },
+ "spell:clairvoyance": {
+  "bytes": 26263,
+  "fetched": "2026-12-13T15:58:27Z"
+ },
+ "spell:cleric": {
+  "bytes": 56443,
+  "fetched": "2026-12-13T15:58:29Z"
+ },
+ "spell:clone": {
+  "bytes": 26206,
+  "fetched": "2026-12-13T15:58:30Z"
+ },
+ "spell:cloud-of-daggers": {
+  "bytes": 26075,
+  "fetched": "2026-12-13T15:58:31Z"
+ },
+ "spell:cloudkill": {
+  "bytes": 26161,
+  "fetched": "2026-12-13T15:58:32Z"
+ },
+ "spell:collapsing-star": {
+  "bytes": 25762,
+  "fetched": "2026-12-13T15:58:34Z"
+ },
+ "spell:color-spray": {
+  "bytes": 25667,
+  "fetched": "2026-12-13T15:58:35Z"
+ },
+ "spell:combustion": {
+  "bytes": 25710,
+  "fetched": "2026-12-13T15:58:36Z"
+ },
+ "spell:command": {
+  "bytes": 26286,
+  "fetched": "2026-12-13T15:58:37Z"
+ },
+ "spell:commune": {
+  "bytes": 26005,
+  "fetched": "2026-12-13T15:58:38Z"
+ },
+ "spell:commune-with-nature": {
+  "bytes": 26388,
+  "fetched": "2026-12-13T15:58:39Z"
+ },
+ "spell:compelled-duel": {
+  "bytes": 25883,
+  "fetched": "2026-12-13T15:58:40Z"
+ },
+ "spell:comprehend-languages": {
+  "bytes": 25896,
+  "fetched": "2026-12-13T15:58:42Z"
+ },
+ "spell:compulsion": {
+  "bytes": 25795,
+  "fetched": "2026-12-13T15:58:43Z"
+ },
+ "spell:cone-of-cold": {
+  "bytes": 25863,
+  "fetched": "2026-12-13T15:58:44Z"
+ },
+ "spell:confusion": {
+  "bytes": 26709,
+  "fetched": "2026-12-13T15:58:45Z"
+ },
+ "spell:conjuration": {
+  "bytes": 45974,
+  "fetched": "2026-12-13T15:58:47Z"
+ },
+ "spell:conjuration-school": {
+  "bytes": 45974,
+  "fetched": "2026-12-13T15:58:48Z"
+ },
+ "spell:conjure-animals": {
+  "bytes": 26318,
+  "fetched": "2026-12-13T15:58:49Z"
+ },
+ "spell:conjure-barrage": {
+  "bytes": 25840,
+  "fetched": "2026-12-13T15:58:51Z"
+ },
+ "spell:conjure-celestial": {
+  "bytes": 26428,
+  "fetched": "2026-12-13T15:58:52Z"
+ },
+ "spell:conjure-constructs": {
+  "bytes": 26423,
+  "fetched": "2026-12-13T15:58:54Z"
+ },
+ "spell:conjure-elemental": {
+  "bytes": 26377,
+  "fetched": "2026-12-13T15:58:56Z"
+ },
+ "spell:conjure-fey": {
+  "bytes": 26158,
+  "fetched": "2026-12-13T15:58:57Z"
+ },
+ "spell:conjure-minor-elementals": {
+  "bytes": 25959,
+  "fetched": "2026-12-13T15:58:58Z"
+ },
+ "spell:conjure-tools": {
+  "bytes": 26163,
+  "fetched": "2026-12-13T15:58:59Z"
+ },
+ "spell:conjure-vermin": {
+  "bytes": 26479,
+  "fetched": "2026-12-13T15:59:00Z"
+ },
+ "spell:conjure-volley": {
+  "bytes": 25807,
+  "fetched": "2026-12-13T15:59:01Z"
+ },
+ "spell:conjure-woodland-beings": {
+  "bytes": 26102,
+  "fetched": "2026-12-13T15:59:02Z"
+ },
+ "spell:consecration": {
+  "bytes": 25585,
+  "fetched": "2026-12-13T15:59:04Z"
+ },
+ "spell:consume-soul": {
+  "bytes": 25837,
+  "fetched": "2026-12-13T15:59:05Z"
+ },
+ "spell:contact-other-plane": {
+  "bytes": 26245,
+  "fetched": "2026-12-13T15:59:06Z"
+ },
+ "spell:contagion": {
+  "bytes": 26113,
+  "fetched": "2026-12-13T15:59:07Z"
+ },
+ "spell:contingency": {
+  "bytes": 26381,
+  "fetched": "2026-12-13T15:59:08Z"
+ },
+ "spell:continual-flame": {
+  "bytes": 25851,
+  "fetched": "2026-12-13T15:59:09Z"
+ },
+ "spell:control-water": {
+  "bytes": 28035,
+  "fetched": "2026-12-13T15:59:11Z"
+ },
+ "spell:control-weather": {
+  "bytes": 27252,
+  "fetched": "2026-12-13T15:59:12Z"
+ },
+ "spell:cordon-of-arrows": {
+  "bytes": 26164,
+  "fetched": "2026-12-13T15:59:13Z"
+ },
+ "spell:counterspell": {
+  "bytes": 25882,
+  "fetched": "2026-12-13T15:59:14Z"
+ },
+ "spell:create-food-and-water": {
+  "bytes": 25809,
+  "fetched": "2026-12-13T15:59:15Z"
+ },
+ "spell:create-or-destroy-water": {
+  "bytes": 26079,
+  "fetched": "2026-12-13T15:59:16Z"
+ },
+ "spell:create-undead": {
+  "bytes": 27130,
+  "fetched": "2026-12-13T15:59:18Z"
+ },
+ "spell:creation": {
+  "bytes": 26586,
+  "fetched": "2026-12-13T15:59:19Z"
+ },
+ "spell:crown-of-madness": {
+  "bytes": 26261,
+  "fetched": "2026-12-13T15:59:20Z"
+ },
+ "spell:crusader-s-mantle": {
+  "bytes": 25395,
+  "fetched": "2026-12-13T15:59:21Z"
+ },
+ "spell:cure-wounds": {
+  "bytes": 25846,
+  "fetched": "2026-12-13T15:59:22Z"
+ },
+ "spell:curse-of-agony": {
+  "bytes": 25836,
+  "fetched": "2026-12-13T15:59:23Z"
+ },
+ "spell:dancing-lights": {
+  "bytes": 26086,
+  "fetched": "2026-12-13T15:59:25Z"
+ },
+ "spell:darkness": {
+  "bytes": 26070,
+  "fetched": "2026-12-13T15:59:26Z"
+ },
+ "spell:darkvision": {
+  "bytes": 25673,
+  "fetched": "2026-12-13T15:59:27Z"
+ },
+ "spell:daylight": {
+  "bytes": 26117,
+  "fetched": "2026-12-13T15:59:28Z"
+ },
+ "spell:death-and-decay": {
+  "bytes": 25901,
+  "fetched": "2026-12-13T15:59:29Z"
+ },
+ "spell:death-armor": {
+  "bytes": 25738,
+  "fetched": "2026-12-13T15:59:30Z"
+ },
+ "spell:death-grip": {
+  "bytes": 25665,
+  "fetched": "2026-12-13T15:59:31Z"
+ },
+ "spell:death-ward": {
+  "bytes": 25762,
+  "fetched": "2026-12-13T15:59:33Z"
+ },
+ "spell:delayed-blast-fireball": {
+  "bytes": 26608,
+  "fetched": "2026-12-13T15:59:34Z"
+ },
+ "spell:demiplane": {
+  "bytes": 26295,
+  "fetched": "2026-12-13T15:59:35Z"
+ },
+ "spell:demon-spikes": {
+  "bytes": 25663,
+  "fetched": "2026-12-13T15:59:36Z"
+ },
+ "spell:deryan-s-helpful-homunculi": {
+  "bytes": 26087,
+  "fetched": "2026-12-13T15:59:37Z"
+ },
+ "spell:destructive-wave": {
+  "bytes": 25660,
+  "fetched": "2026-12-13T15:59:38Z"
+ },
+ "spell:detect-evil-and-good": {
+  "bytes": 25769,
+  "fetched": "2026-12-13T15:59:40Z"
+ },
+ "spell:detect-magic": {
+  "bytes": 26271,
+  "fetched": "2026-12-13T15:59:41Z"
+ },
+ "spell:detect-poison-and-disease": {
+  "bytes": 25912,
+  "fetched": "2026-12-13T15:59:42Z"
+ },
+ "spell:detect-thoughts": {
+  "bytes": 26912,
+  "fetched": "2026-12-13T15:59:43Z"
+ },
+ "spell:detonate": {
+  "bytes": 26207,
+  "fetched": "2026-12-13T15:59:44Z"
+ },
+ "spell:dimension-door": {
+  "bytes": 26225,
+  "fetched": "2026-12-13T15:59:45Z"
+ },
+ "spell:dirge": {
+  "bytes": 26613,
+  "fetched": "2026-12-13T15:59:46Z"
+ },
+ "spell:disguise-self": {
+  "bytes": 26245,
+  "fetched": "2026-12-13T15:59:48Z"
+ },
+ "spell:disintegrate": {
+  "bytes": 26361,
+  "fetched": "2026-12-13T15:59:49Z"
+ },
+ "spell:dispel-evil-and-good": {
+  "bytes": 26294,
+  "fetched": "2026-12-13T15:59:50Z"
+ },
+ "spell:dispel-magic": {
+  "bytes": 26317,
+  "fetched": "2026-12-13T15:59:51Z"
+ },
+ "spell:disruptive-tune": {
+  "bytes": 25841,
+  "fetched": "2026-12-13T15:59:52Z"
+ },
+ "spell:dissonant-whispers": {
+  "bytes": 25817,
+  "fetched": "2026-12-13T15:59:53Z"
+ },
+ "spell:distorted-distance": {
+  "bytes": 26346,
+  "fetched": "2026-12-13T15:59:55Z"
+ },
+ "spell:divination": {
+  "bytes": 25998,
+  "fetched": "2026-12-13T15:59:56Z"
+ },
+ "spell:divination-school": {
+  "bytes": 35531,
+  "fetched": "2026-12-13T15:59:57Z"
+ },
+ "spell:divine-favor": {
+  "bytes": 25409,
+  "fetched": "2026-12-13T15:59:58Z"
+ },
+ "spell:divine-shield": {
+  "bytes": 25641,
+  "fetched": "2026-12-13T15:59:59Z"
+ },
+ "spell:divine-smite": {
+  "bytes": 25649,
+  "fetched": "2026-12-13T16:00:00Z"
+ },
+ "spell:divine-word": {
+  "bytes": 26363,
+  "fetched": "2026-12-13T16:00:02Z"
+ },
+ "spell:dominate-beast": {
+  "bytes": 26513,
+  "fetched": "2026-12-13T16:00:03Z"
+ },
+ "spell:dominate-monster": {
+  "bytes": 26540,
+  "fetched": "2026-12-13T16:00:04Z"
+ },
+ "spell:dominate-person": {
+  "bytes": 26516,
+  "fetched": "2026-12-13T16:00:05Z"
+ },
+ "spell:doomtide": {
+  "bytes": 26945,
+  "fetched": "2026-12-13T16:00:06Z"
+ },
+ "spell:dragon-s-breath": {
+  "bytes": 25961,
+  "fetched": "2026-12-13T16:00:07Z"
+ },
+ "spell:drawmij-s-instant-summons": {
+  "bytes": 26132,
+  "fetched": "2026-12-13T16:00:09Z"
+ },
+ "spell:dream": {
+  "bytes": 26478,
+  "fetched": "2026-12-13T16:00:10Z"
+ },
+ "spell:dream-breath": {
+  "bytes": 25588,
+  "fetched": "2026-12-13T16:00:11Z"
+ },
+ "spell:dream-flight": {
+  "bytes": 25889,
+  "fetched": "2026-12-13T16:00:12Z"
+ },
+ "spell:drops": {
+  "bytes": 30294,
+  "fetched": "2026-12-13T16:00:13Z"
+ },
+ "spell:druid": {
+  "bytes": 61995,
+  "fetched": "2026-12-13T16:00:15Z"
+ },
+ "spell:druidcraft": {
+  "bytes": 26145,
+  "fetched": "2026-12-13T16:00:16Z"
+ },
+ "spell:dueling-ground": {
+  "bytes": 27039,
+  "fetched": "2026-12-13T16:00:17Z"
+ },
+ "spell:earthquake": {
+  "bytes": 27124,
+  "fetched": "2026-12-13T16:00:18Z"
+ },
+ "spell:ebon-might": {
+  "bytes": 25666,
+  "fetched": "2026-12-13T16:00:19Z"
+ },
+ "spell:efota": {
+  "bytes": 24273,
+  "fetched": "2026-12-13T16:00:21Z"
+ },
+ "spell:eldritch-blast": {
+  "bytes": 25717,
+  "fetched": "2026-12-13T16:00:22Z"
+ },
+ "spell:elemental-weapon": {
+  "bytes": 26083,
+  "fetched": "2026-12-13T16:00:23Z"
+ },
+ "spell:elementalism": {
+  "bytes": 26780,
+  "fetched": "2026-12-13T16:00:24Z"
+ },
+ "spell:elminster-s-effulgent-spheres": {
+  "bytes": 26501,
+  "fetched": "2026-12-13T16:00:25Z"
+ },
+ "spell:elminster-s-elusion": {
+  "bytes": 25724,
+  "fetched": "2026-12-13T16:00:26Z"
+ },
+ "spell:emberstorm": {
+  "bytes": 25911,
+  "fetched": "2026-12-13T16:00:27Z"
+ },
+ "spell:emerald-blossom": {
+  "bytes": 25910,
+  "fetched": "2026-12-13T16:00:29Z"
+ },
+ "spell:enchantment": {
+  "bytes": 37942,
+  "fetched": "2026-12-13T16:00:30Z"
+ },
+ "spell:enchantment-school": {
+  "bytes": 37942,
+  "fetched": "2026-12-13T16:00:31Z"
+ },
+ "spell:enervation": {
+  "bytes": 26271,
+  "fetched": "2026-12-13T16:00:32Z"
+ },
+ "spell:enhance-ability": {
+  "bytes": 26110,
+  "fetched": "2026-12-13T16:00:33Z"
+ },
+ "spell:enlarge-reduce": {
+  "bytes": 26818,
+  "fetched": "2026-12-13T16:00:35Z"
+ },
+ "spell:ensnaring-strike": {
+  "bytes": 26080,
+  "fetched": "2026-12-13T16:00:36Z"
+ },
+ "spell:entangle": {
+  "bytes": 25926,
+  "fetched": "2026-12-13T16:00:37Z"
+ },
+ "spell:enthrall": {
+  "bytes": 25712,
+  "fetched": "2026-12-13T16:00:38Z"
+ },
+ "spell:entrancing-mirrors": {
+  "bytes": 26112,
+  "fetched": "2026-12-13T16:00:39Z"
+ },
+ "spell:entropic-embrace": {
+  "bytes": 26353,
+  "fetched": "2026-12-13T16:00:40Z"
+ },
+ "spell:eruption": {
+  "bytes": 25828,
+  "fetched": "2026-12-13T16:00:42Z"
+ },
+ "spell:etherealness": {
+  "bytes": 26869,
+  "fetched": "2026-12-13T16:00:43Z"
+ },
+ "spell:evard-s-black-tentacles": {
+  "bytes": 26038,
+  "fetched": "2026-12-13T16:00:44Z"
+ },
+ "spell:evocation": {
+  "bytes": 48855,
+  "fetched": "2026-12-13T16:00:46Z"
+ },
+ "spell:evocation-school": {
+  "bytes": 48855,
+  "fetched": "2026-12-13T16:00:47Z"
+ },
+ "spell:expeditious-retreat": {
+  "bytes": 25682,
+  "fetched": "2026-12-13T16:00:48Z"
+ },
+ "spell:explosive-trap": {
+  "bytes": 25842,
+  "fetched": "2026-12-13T16:00:49Z"
+ },
+ "spell:eye-beam": {
+  "bytes": 25882,
+  "fetched": "2026-12-13T16:00:50Z"
+ },
+ "spell:eyebite": {
+  "bytes": 26487,
+  "fetched": "2026-12-13T16:00:51Z"
+ },
+ "spell:fabricate": {
+  "bytes": 26293,
+  "fetched": "2026-12-13T16:00:53Z"
+ },
+ "spell:faerie-fire": {
+  "bytes": 25855,
+  "fetched": "2026-12-13T16:00:54Z"
+ },
+ "spell:false-life": {
+  "bytes": 25633,
+  "fetched": "2026-12-13T16:00:55Z"
+ },
+ "spell:fear": {
+  "bytes": 25974,
+  "fetched": "2026-12-13T16:00:56Z"
+ },
+ "spell:feather-fall": {
+  "bytes": 25889,
+  "fetched": "2026-12-13T16:00:57Z"
+ },
+ "spell:feign-death": {
+  "bytes": 25942,
+  "fetched": "2026-12-13T16:00:58Z"
+ },
+ "spell:feign-interest": {
+  "bytes": 25942,
+  "fetched": "2026-12-13T16:00:59Z"
+ },
+ "spell:fel-rush": {
+  "bytes": 26015,
+  "fetched": "2026-12-13T16:01:01Z"
+ },
+ "spell:feral-prowl": {
+  "bytes": 25629,
+  "fetched": "2026-12-13T16:01:03Z"
+ },
+ "spell:festering-blast": {
+  "bytes": 26144,
+  "fetched": "2026-12-13T16:01:04Z"
+ },
+ "spell:fiery-brand": {
+  "bytes": 25846,
+  "fetched": "2026-12-13T16:01:05Z"
+ },
+ "spell:find-familiar": {
+  "bytes": 27351,
+  "fetched": "2026-12-13T16:01:06Z"
+ },
+ "spell:find-steed": {
+  "bytes": 29008,
+  "fetched": "2026-12-13T16:01:07Z"
+ },
+ "spell:find-the-path": {
+  "bytes": 26072,
+  "fetched": "2026-12-13T16:01:08Z"
+ },
+ "spell:find-traps": {
+  "bytes": 26008,
+  "fetched": "2026-12-13T16:01:10Z"
+ },
+ "spell:finger-of-death": {
+  "bytes": 25811,
+  "fetched": "2026-12-13T16:01:11Z"
+ },
+ "spell:fire-bolt": {
+  "bytes": 25810,
+  "fetched": "2026-12-13T16:01:12Z"
+ },
+ "spell:fire-shield": {
+  "bytes": 26011,
+  "fetched": "2026-12-13T16:01:13Z"
+ },
+ "spell:fire-storm": {
+  "bytes": 25847,
+  "fetched": "2026-12-13T16:01:14Z"
+ },
+ "spell:fireball": {
+  "bytes": 25905,
+  "fetched": "2026-12-13T16:01:15Z"
+ },
+ "spell:flame-blade": {
+  "bytes": 26024,
+  "fetched": "2026-12-13T16:01:17Z"
+ },
+ "spell:flame-strike": {
+  "bytes": 25763,
+  "fetched": "2026-12-13T16:01:18Z"
+ },
+ "spell:flaming-sphere": {
+  "bytes": 26442,
+  "fetched": "2026-12-13T16:01:19Z"
+ },
+ "spell:flesh-to-stone": {
+  "bytes": 23431,
+  "fetched": "2026-12-13T16:01:20Z"
+ },
+ "spell:flurry": {
+  "bytes": 25706,
+  "fetched": "2026-12-13T16:01:21Z"
+ },
+ "spell:fly": {
+  "bytes": 25832,
+  "fetched": "2026-12-13T16:01:22Z"
+ },
+ "spell:fog-cloud": {
+  "bytes": 25844,
+  "fetched": "2026-12-13T16:01:24Z"
+ },
+ "spell:forbiddance": {
+  "bytes": 26693,
+  "fetched": "2026-12-13T16:01:25Z"
+ },
+ "spell:forcecage": {
+  "bytes": 26778,
+  "fetched": "2026-12-13T16:01:26Z"
+ },
+ "spell:foresight": {
+  "bytes": 25755,
+  "fetched": "2026-12-13T16:01:27Z"
+ },
+ "spell:fount-of-moonlight": {
+  "bytes": 25956,
+  "fetched": "2026-12-13T16:01:28Z"
+ },
+ "spell:fractured-awareness": {
+  "bytes": 26076,
+  "fetched": "2026-12-13T16:01:29Z"
+ },
+ "spell:freedom-of-movement": {
+  "bytes": 26229,
+  "fetched": "2026-12-13T16:01:31Z"
+ },
+ "spell:freezing-trap": {
+  "bytes": 25788,
+  "fetched": "2026-12-13T16:01:32Z"
+ },
+ "spell:frhof": {
+  "bytes": 30995,
+  "fetched": "2026-12-13T16:01:33Z"
+ },
+ "spell:friends": {
+  "bytes": 26047,
+  "fetched": "2026-12-13T16:01:34Z"
+ },
+ "spell:frost-nova": {
+  "bytes": 25811,
+  "fetched": "2026-12-13T16:01:35Z"
+ },
+ "spell:frostscythe": {
+  "bytes": 25866,
+  "fetched": "2026-12-13T16:01:37Z"
+ },
+ "spell:gaseous-form": {
+  "bytes": 26532,
+  "fetched": "2026-12-13T16:01:38Z"
+ },
+ "spell:gate": {
+  "bytes": 26730,
+  "fetched": "2026-12-13T16:01:39Z"
+ },
+ "spell:geas": {
+  "bytes": 26578,
+  "fetched": "2026-12-13T16:01:40Z"
+ },
+ "spell:gentle-repose": {
+  "bytes": 25854,
+  "fetched": "2026-12-13T16:01:41Z"
+ },
+ "spell:giant-insect": {
+  "bytes": 28349,
+  "fetched": "2026-12-13T16:01:42Z"
+ },
+ "spell:glibness": {
+  "bytes": 25574,
+  "fetched": "2026-12-13T16:01:44Z"
+ },
+ "spell:globe-of-invulnerability": {
+  "bytes": 26009,
+  "fetched": "2026-12-13T16:01:45Z"
+ },
+ "spell:glyph-of-warding": {
+  "bytes": 28343,
+  "fetched": "2026-12-13T16:01:46Z"
+ },
+ "spell:goodberry": {
+  "bytes": 25672,
+  "fetched": "2026-12-13T16:01:47Z"
+ },
+ "spell:grasping-vine": {
+  "bytes": 26217,
+  "fetched": "2026-12-13T16:01:48Z"
+ },
+ "spell:grave-ground": {
+  "bytes": 26264,
+  "fetched": "2026-12-13T16:01:49Z"
+ },
+ "spell:grease": {
+  "bytes": 25834,
+  "fetched": "2026-12-13T16:01:50Z"
+ },
+ "spell:greater-invisibility": {
+  "bytes": 25555,
+  "fetched": "2026-12-13T16:01:52Z"
+ },
+ "spell:greater-restoration": {
+  "bytes": 26079,
+  "fetched": "2026-12-13T16:01:53Z"
+ },
+ "spell:guardian-of-faith": {
+  "bytes": 25868,
+  "fetched": "2026-12-13T16:01:54Z"
+ },
+ "spell:guards-and-wards": {
+  "bytes": 27958,
+  "fetched": "2026-12-13T16:01:55Z"
+ },
+ "spell:guidance": {
+  "bytes": 25576,
+  "fetched": "2026-12-13T16:01:56Z"
+ },
+ "spell:guided-prayer": {
+  "bytes": 25599,
+  "fetched": "2026-12-13T16:01:57Z"
+ },
+ "spell:guiding-bolt": {
+  "bytes": 25652,
+  "fetched": "2026-12-13T16:01:59Z"
+ },
+ "spell:gust-of-wind": {
+  "bytes": 26301,
+  "fetched": "2026-12-13T16:02:00Z"
+ },
+ "spell:hail-of-thorns": {
+  "bytes": 25812,
+  "fetched": "2026-12-13T16:02:01Z"
+ },
+ "spell:hallow": {
+  "bytes": 27477,
+  "fetched": "2026-12-13T16:02:02Z"
+ },
+ "spell:hallucinatory-terrain": {
+  "bytes": 26449,
+  "fetched": "2026-12-13T16:02:03Z"
+ },
+ "spell:hand-of-guldan": {
+  "bytes": 26030,
+  "fetched": "2026-12-13T16:02:04Z"
+ },
+ "spell:harm": {
+  "bytes": 25641,
+  "fetched": "2026-12-13T16:02:06Z"
+ },
+ "spell:haste": {
+  "bytes": 25976,
+  "fetched": "2026-12-13T16:02:07Z"
+ },
+ "spell:heal": {
+  "bytes": 25648,
+  "fetched": "2026-12-13T16:02:08Z"
+ },
+ "spell:healing-word": {
+  "bytes": 25678,
+  "fetched": "2026-12-13T16:02:09Z"
+ },
+ "spell:heat-metal": {
+  "bytes": 26299,
+  "fetched": "2026-12-13T16:02:10Z"
+ },
+ "spell:hellish-rebuke": {
+  "bytes": 25739,
+  "fetched": "2026-12-13T16:02:11Z"
+ },
+ "spell:heroes-feast": {
+  "bytes": 26064,
+  "fetched": "2026-12-13T16:02:12Z"
+ },
+ "spell:heroism": {
+  "bytes": 25727,
+  "fetched": "2026-12-13T16:02:14Z"
+ },
+ "spell:hex": {
+  "bytes": 25941,
+  "fetched": "2026-12-13T16:02:15Z"
+ },
+ "spell:hindsight": {
+  "bytes": 25709,
+  "fetched": "2026-12-13T16:02:16Z"
+ },
+ "spell:hold-monster": {
+  "bytes": 25931,
+  "fetched": "2026-12-13T16:02:17Z"
+ },
+ "spell:hold-person": {
+  "bytes": 26051,
+  "fetched": "2026-12-13T16:02:18Z"
+ },
+ "spell:holy-aura": {
+  "bytes": 25759,
+  "fetched": "2026-12-13T16:02:19Z"
+ },
+ "spell:holy-nova": {
+  "bytes": 25811,
+  "fetched": "2026-12-13T16:02:21Z"
+ },
+ "spell:holy-star-of-mystra": {
+  "bytes": 26353,
+  "fetched": "2026-12-13T16:02:22Z"
+ },
+ "spell:homunculus-servant": {
+  "bytes": 28525,
+  "fetched": "2026-12-13T16:02:23Z"
+ },
+ "spell:hunger-of-hadar": {
+  "bytes": 26159,
+  "fetched": "2026-12-13T16:02:24Z"
+ },
+ "spell:hunter-s-mark": {
+  "bytes": 25931,
+  "fetched": "2026-12-13T16:02:25Z"
+ },
+ "spell:hypnotic-pattern": {
+  "bytes": 26031,
+  "fetched": "2026-12-13T16:02:31Z"
+ },
+ "spell:ice-knife": {
+  "bytes": 25904,
+  "fetched": "2026-12-13T16:02:32Z"
+ },
+ "spell:ice-storm": {
+  "bytes": 25943,
+  "fetched": "2026-12-13T16:02:33Z"
+ },
+ "spell:identify": {
+  "bytes": 25960,
+  "fetched": "2026-12-13T16:02:34Z"
+ },
+ "spell:illusion": {
+  "bytes": 34381,
+  "fetched": "2026-12-13T16:02:36Z"
+ },
+ "spell:illusion-school": {
+  "bytes": 34381,
+  "fetched": "2026-12-13T16:02:37Z"
+ },
+ "spell:illusory-dragon": {
+  "bytes": 26939,
+  "fetched": "2026-12-13T16:02:38Z"
+ },
+ "spell:illusory-script": {
+  "bytes": 26199,
+  "fetched": "2026-12-13T16:02:39Z"
+ },
+ "spell:imprisonment": {
+  "bytes": 24568,
+  "fetched": "2026-12-13T16:02:41Z"
+ },
+ "spell:incendiary-cloud": {
+  "bytes": 26202,
+  "fetched": "2026-12-13T16:02:42Z"
+ },
+ "spell:infernal-strike": {
+  "bytes": 25993,
+  "fetched": "2026-12-13T16:02:43Z"
+ },
+ "spell:inflict-doubt": {
+  "bytes": 25838,
+  "fetched": "2026-12-13T16:02:44Z"
+ },
+ "spell:inflict-wounds": {
+  "bytes": 25582,
+  "fetched": "2026-12-13T16:02:45Z"
+ },
+ "spell:innervate": {
+  "bytes": 25618,
+  "fetched": "2026-12-13T16:02:46Z"
+ },
+ "spell:insect-plague": {
+  "bytes": 26124,
+  "fetched": "2026-12-13T16:02:48Z"
+ },
+ "spell:insidious-rhythm": {
+  "bytes": 25997,
+  "fetched": "2026-12-13T16:02:49Z"
+ },
+ "spell:invisibility": {
+  "bytes": 25916,
+  "fetched": "2026-12-13T16:02:50Z"
+ },
+ "spell:invulnerability": {
+  "bytes": 25505,
+  "fetched": "2026-12-13T16:02:51Z"
+ },
+ "spell:iron-body": {
+  "bytes": 25984,
+  "fetched": "2026-12-13T16:02:52Z"
+ },
+ "spell:jallarzi-s-storm-of-radiance": {
+  "bytes": 26276,
+  "fetched": "2026-12-13T16:02:53Z"
+ },
+ "spell:jump": {
+  "bytes": 25851,
+  "fetched": "2026-12-13T16:02:54Z"
+ },
+ "spell:knock": {
+  "bytes": 26071,
+  "fetched": "2026-12-13T16:02:56Z"
+ },
+ "spell:laeral-s-silver-lance": {
+  "bytes": 25999,
+  "fetched": "2026-12-13T16:02:57Z"
+ },
+ "spell:lay-waste": {
+  "bytes": 25708,
+  "fetched": "2026-12-13T16:02:58Z"
+ },
+ "spell:leeching-strike": {
+  "bytes": 25845,
+  "fetched": "2026-12-13T16:02:59Z"
+ },
+ "spell:legend-lore": {
+  "bytes": 26174,
+  "fetched": "2026-12-13T16:03:00Z"
+ },
+ "spell:leomund-s-lamentable-belaborment": {
+  "bytes": 26478,
+  "fetched": "2026-12-13T16:03:01Z"
+ },
+ "spell:leomund-s-tiny-hut": {
+  "bytes": 26307,
+  "fetched": "2026-12-13T16:03:03Z"
+ },
+ "spell:leomunds-secret-chest": {
+  "bytes": 26483,
+  "fetched": "2026-12-13T16:03:04Z"
+ },
+ "spell:lesser-restoration": {
+  "bytes": 25755,
+  "fetched": "2026-12-13T16:03:05Z"
+ },
+ "spell:levitate": {
+  "bytes": 26307,
+  "fetched": "2026-12-13T16:03:06Z"
+ },
+ "spell:light": {
+  "bytes": 25906,
+  "fetched": "2026-12-13T16:03:07Z"
+ },
+ "spell:lightning-arrow": {
+  "bytes": 26077,
+  "fetched": "2026-12-13T16:03:08Z"
+ },
+ "spell:lightning-bolt": {
+  "bytes": 25795,
+  "fetched": "2026-12-13T16:03:09Z"
+ },
+ "spell:lightning-ring": {
+  "bytes": 26362,
+  "fetched": "2026-12-13T16:03:11Z"
+ },
+ "spell:link-collection": {
+  "bytes": 45514,
+  "fetched": "2026-12-13T16:03:12Z"
+ },
+ "spell:living-flame": {
+  "bytes": 26035,
+  "fetched": "2026-12-13T16:03:13Z"
+ },
+ "spell:locate-animals-or-plants": {
+  "bytes": 25720,
+  "fetched": "2026-12-13T16:03:14Z"
+ },
+ "spell:locate-creature": {
+  "bytes": 26460,
+  "fetched": "2026-12-13T16:03:15Z"
+ },
+ "spell:locate-object": {
+  "bytes": 26261,
+  "fetched": "2026-12-13T16:03:16Z"
+ },
+ "spell:longstrider": {
+  "bytes": 25793,
+  "fetched": "2026-12-13T16:03:18Z"
+ },
+ "spell:mage-armor": {
+  "bytes": 25577,
+  "fetched": "2026-12-13T16:03:19Z"
+ },
+ "spell:mage-hand": {
+  "bytes": 26186,
+  "fetched": "2026-12-13T16:03:20Z"
+ },
+ "spell:magic-circle": {
+  "bytes": 26733,
+  "fetched": "2026-12-13T16:03:21Z"
+ },
+ "spell:magic-jar": {
+  "bytes": 27581,
+  "fetched": "2026-12-13T16:03:22Z"
+ },
+ "spell:magic-missile": {
+  "bytes": 25770,
+  "fetched": "2026-12-13T16:03:23Z"
+ },
+ "spell:magic-mouth": {
+  "bytes": 26711,
+  "fetched": "2026-12-13T16:03:25Z"
+ },
+ "spell:magic-weapon": {
+  "bytes": 25935,
+  "fetched": "2026-12-13T16:03:26Z"
+ },
+ "spell:major-image": {
+  "bytes": 26972,
+  "fetched": "2026-12-13T16:03:27Z"
+ },
+ "spell:mass-cure-wounds": {
+  "bytes": 25804,
+  "fetched": "2026-12-13T16:03:28Z"
+ },
+ "spell:mass-heal": {
+  "bytes": 25587,
+  "fetched": "2026-12-13T16:03:29Z"
+ },
+ "spell:mass-healing-word": {
+  "bytes": 25651,
+  "fetched": "2026-12-13T16:03:30Z"
+ },
+ "spell:mass-polymorph": {
+  "bytes": 26489,
+  "fetched": "2026-12-13T16:03:32Z"
+ },
+ "spell:mass-suggestion": {
+  "bytes": 26549,
+  "fetched": "2026-12-13T16:03:33Z"
+ },
+ "spell:maze": {
+  "bytes": 25758,
+  "fetched": "2026-12-13T16:03:34Z"
+ },
+ "spell:meld-into-stone": {
+  "bytes": 26572,
+  "fetched": "2026-12-13T16:03:35Z"
+ },
+ "spell:melfs-acid-arrow": {
+  "bytes": 25835,
+  "fetched": "2026-12-13T16:03:37Z"
+ },
+ "spell:mending": {
+  "bytes": 25951,
+  "fetched": "2026-12-13T16:03:38Z"
+ },
+ "spell:message": {
+  "bytes": 25947,
+  "fetched": "2026-12-13T16:03:39Z"
+ },
+ "spell:metamorphosis": {
+  "bytes": 26160,
+  "fetched": "2026-12-13T16:03:40Z"
+ },
+ "spell:meteor-swarm": {
+  "bytes": 25932,
+  "fetched": "2026-12-13T16:03:41Z"
+ },
+ "spell:mind-blank": {
+  "bytes": 25740,
+  "fetched": "2026-12-13T16:03:42Z"
+ },
+ "spell:mind-sliver": {
+  "bytes": 25811,
+  "fetched": "2026-12-13T16:03:43Z"
+ },
+ "spell:mind-spike": {
+  "bytes": 26103,
+  "fetched": "2026-12-13T16:03:45Z"
+ },
+ "spell:minor-illusion": {
+  "bytes": 26691,
+  "fetched": "2026-12-13T16:03:46Z"
+ },
+ "spell:mirage-arcane": {
+  "bytes": 26526,
+  "fetched": "2026-12-13T16:03:47Z"
+ },
+ "spell:mirror-image": {
+  "bytes": 26168,
+  "fetched": "2026-12-13T16:03:48Z"
+ },
+ "spell:mislead": {
+  "bytes": 25937,
+  "fetched": "2026-12-13T16:03:49Z"
+ },
+ "spell:misty-step": {
+  "bytes": 25537,
+  "fetched": "2026-12-13T16:03:50Z"
+ },
+ "spell:modify-memory": {
+  "bytes": 27519,
+  "fetched": "2026-12-13T16:03:52Z"
+ },
+ "spell:moment-of-prescience": {
+  "bytes": 25662,
+  "fetched": "2026-12-13T16:03:53Z"
+ },
+ "spell:moonbeam": {
+  "bytes": 26292,
+  "fetched": "2026-12-13T16:03:54Z"
+ },
+ "spell:moonfire": {
+  "bytes": 25895,
+  "fetched": "2026-12-13T16:03:55Z"
+ },
+ "spell:mordenkainen-s-faithful-hound": {
+  "bytes": 26249,
+  "fetched": "2026-12-13T16:03:56Z"
+ },
+ "spell:mordenkainen-s-lucubration": {
+  "bytes": 25706,
+  "fetched": "2026-12-13T16:03:57Z"
+ },
+ "spell:mordenkainen-s-magnificent-mansion": {
+  "bytes": 27033,
+  "fetched": "2026-12-13T16:03:59Z"
+ },
+ "spell:mordenkainen-s-private-sanctum": {
+  "bytes": 26580,
+  "fetched": "2026-12-13T16:04:00Z"
+ },
+ "spell:mordenkainen-s-sword": {
+  "bytes": 25922,
+  "fetched": "2026-12-13T16:04:01Z"
+ },
+ "spell:move-earth": {
+  "bytes": 26699,
+  "fetched": "2026-12-13T16:04:02Z"
+ },
+ "spell:necromancy": {
+  "bytes": 37994,
+  "fetched": "2026-12-13T16:04:04Z"
+ },
+ "spell:necromancy-school": {
+  "bytes": 37994,
+  "fetched": "2026-12-13T16:04:05Z"
+ },
+ "spell:negative-energy-flood": {
+  "bytes": 26109,
+  "fetched": "2026-12-13T16:04:06Z"
+ },
+ "spell:nondetection": {
+  "bytes": 25777,
+  "fetched": "2026-12-13T16:04:07Z"
+ },
+ "spell:nystul-s-magic-aura": {
+  "bytes": 26268,
+  "fetched": "2026-12-13T16:04:09Z"
+ },
+ "spell:otiluke-s-freezing-sphere": {
+  "bytes": 26643,
+  "fetched": "2026-12-13T16:04:10Z"
+ },
+ "spell:otilukes-resilient-sphere": {
+  "bytes": 26463,
+  "fetched": "2026-12-13T16:04:11Z"
+ },
+ "spell:otto-s-irresistible-dance": {
+  "bytes": 26102,
+  "fetched": "2026-12-13T16:04:12Z"
+ },
+ "spell:paladin": {
+  "bytes": 39961,
+  "fetched": "2026-12-13T16:04:14Z"
+ },
+ "spell:pass-without-trace": {
+  "bytes": 25635,
+  "fetched": "2026-12-13T16:04:15Z"
+ },
+ "spell:passwall": {
+  "bytes": 25833,
+  "fetched": "2026-12-13T16:04:16Z"
+ },
+ "spell:phantasmal-force": {
+  "bytes": 26741,
+  "fetched": "2026-12-13T16:04:17Z"
+ },
+ "spell:phantasmal-killer": {
+  "bytes": 26104,
+  "fetched": "2026-12-13T16:04:18Z"
+ },
+ "spell:phantom-steed": {
+  "bytes": 25987,
+  "fetched": "2026-12-13T16:04:20Z"
+ },
+ "spell:pinky-swear": {
+  "bytes": 25902,
+  "fetched": "2026-12-13T16:04:21Z"
+ },
+ "spell:planar-ally": {
+  "bytes": 27374,
+  "fetched": "2026-12-13T16:04:22Z"
+ },
+ "spell:planar-binding": {
+  "bytes": 26927,
+  "fetched": "2026-12-13T16:04:23Z"
+ },
+ "spell:plane-shift": {
+  "bytes": 26302,
+  "fetched": "2026-12-13T16:04:24Z"
+ },
+ "spell:plant-growth": {
+  "bytes": 26218,
+  "fetched": "2026-12-13T16:04:25Z"
+ },
+ "spell:poison-spray": {
+  "bytes": 25850,
+  "fetched": "2026-12-13T16:04:27Z"
+ },
+ "spell:polymorph": {
+  "bytes": 26596,
+  "fetched": "2026-12-13T16:04:28Z"
+ },
+ "spell:power-word-fortify": {
+  "bytes": 25550,
+  "fetched": "2026-12-13T16:04:29Z"
+ },
+ "spell:power-word-heal": {
+  "bytes": 25681,
+  "fetched": "2026-12-13T16:04:30Z"
+ },
+ "spell:power-word-kill": {
+  "bytes": 25666,
+  "fetched": "2026-12-13T16:04:31Z"
+ },
+ "spell:power-word-pain": {
+  "bytes": 26403,
+  "fetched": "2026-12-13T16:04:32Z"
+ },
+ "spell:power-word-stun": {
+  "bytes": 25854,
+  "fetched": "2026-12-13T16:04:34Z"
+ },
+ "spell:prayer-of-healing": {
+  "bytes": 25775,
+  "fetched": "2026-12-13T16:04:35Z"
+ },
+ "spell:prayer-of-mending": {
+  "bytes": 25947,
+  "fetched": "2026-12-13T16:04:36Z"
+ },
+ "spell:prestidigitation": {
+  "bytes": 26668,
+  "fetched": "2026-12-13T16:04:37Z"
+ },
+ "spell:prismatic-spray": {
+  "bytes": 27486,
+  "fetched": "2026-12-13T16:04:38Z"
+ },
+ "spell:prismatic-wall": {
+  "bytes": 29533,
+  "fetched": "2026-12-13T16:04:39Z"
+ },
+ "spell:produce-flame": {
+  "bytes": 25891,
+  "fetched": "2026-12-13T16:04:41Z"
+ },
+ "spell:programmed-illusion": {
+  "bytes": 26760,
+  "fetched": "2026-12-13T16:04:42Z"
+ },
+ "spell:project-image": {
+  "bytes": 26422,
+  "fetched": "2026-12-13T16:04:43Z"
+ },
+ "spell:protection-from-energy": {
+  "bytes": 25837,
+  "fetched": "2026-12-13T16:04:44Z"
+ },
+ "spell:protection-from-evil-and-good": {
+  "bytes": 26255,
+  "fetched": "2026-12-13T16:04:45Z"
+ },
+ "spell:protection-from-poison": {
+  "bytes": 25811,
+  "fetched": "2026-12-13T16:04:46Z"
+ },
+ "spell:psychic-horror": {
+  "bytes": 25956,
+  "fetched": "2026-12-13T16:04:48Z"
+ },
+ "spell:purify-food-and-drink": {
+  "bytes": 25687,
+  "fetched": "2026-12-13T16:04:49Z"
+ },
+ "spell:quick-clothier": {
+  "bytes": 26010,
+  "fetched": "2026-12-13T16:04:50Z"
+ },
+ "spell:rain-of-fire": {
+  "bytes": 26204,
+  "fetched": "2026-12-13T16:04:51Z"
+ },
+ "spell:raise-dead": {
+  "bytes": 26144,
+  "fetched": "2026-12-13T16:04:52Z"
+ },
+ "spell:ranger": {
+  "bytes": 44343,
+  "fetched": "2026-12-13T16:04:54Z"
+ },
+ "spell:rary-s-telepathic-bond": {
+  "bytes": 25916,
+  "fetched": "2026-12-13T16:04:55Z"
+ },
+ "spell:ray-of-enfeeblement": {
+  "bytes": 25929,
+  "fetched": "2026-12-13T16:04:56Z"
+ },
+ "spell:ray-of-frost": {
+  "bytes": 25802,
+  "fetched": "2026-12-13T16:04:57Z"
+ },
+ "spell:ray-of-sickness": {
+  "bytes": 25721,
+  "fetched": "2026-12-13T16:04:59Z"
+ },
+ "spell:regenerate": {
+  "bytes": 25626,
+  "fetched": "2026-12-13T16:05:00Z"
+ },
+ "spell:regrowth": {
+  "bytes": 25560,
+  "fetched": "2026-12-13T16:05:01Z"
+ },
+ "spell:reincarnate": {
+  "bytes": 26388,
+  "fetched": "2026-12-13T16:05:03Z"
+ },
+ "spell:remorseless-winter": {
+  "bytes": 25994,
+  "fetched": "2026-12-13T16:05:04Z"
+ },
+ "spell:remove-curse": {
+  "bytes": 25717,
+  "fetched": "2026-12-13T16:05:05Z"
+ },
+ "spell:rescue": {
+  "bytes": 25539,
+  "fetched": "2026-12-13T16:05:06Z"
+ },
+ "spell:resistance": {
+  "bytes": 25788,
+  "fetched": "2026-12-13T16:05:07Z"
+ },
+ "spell:resurrection": {
+  "bytes": 26180,
+  "fetched": "2026-12-13T16:05:08Z"
+ },
+ "spell:reverse-gravity": {
+  "bytes": 26202,
+  "fetched": "2026-12-13T16:05:10Z"
+ },
+ "spell:revivify": {
+  "bytes": 25808,
+  "fetched": "2026-12-13T16:05:11Z"
+ },
+ "spell:reweave-fate": {
+  "bytes": 25908,
+  "fetched": "2026-12-13T16:05:12Z"
+ },
+ "spell:roar-of-ursoc": {
+  "bytes": 25620,
+  "fetched": "2026-12-13T16:05:13Z"
+ },
+ "spell:rope-trick": {
+  "bytes": 25998,
+  "fetched": "2026-12-13T16:05:14Z"
+ },
+ "spell:rune-strike": {
+  "bytes": 25767,
+  "fetched": "2026-12-13T16:05:15Z"
+ },
+ "spell:sacred-flame": {
+  "bytes": 25670,
+  "fetched": "2026-12-13T16:05:17Z"
+ },
+ "spell:sanctuary": {
+  "bytes": 25810,
+  "fetched": "2026-12-13T16:05:18Z"
+ },
+ "spell:scorching-ray": {
+  "bytes": 25676,
+  "fetched": "2026-12-13T16:05:19Z"
+ },
+ "spell:scourge-strike": {
+  "bytes": 25954,
+  "fetched": "2026-12-13T16:05:20Z"
+ },
+ "spell:scrying": {
+  "bytes": 27208,
+  "fetched": "2026-12-13T16:05:21Z"
+ },
+ "spell:searing-orb": {
+  "bytes": 26056,
+  "fetched": "2026-12-13T16:05:22Z"
+ },
+ "spell:searing-smite": {
+  "bytes": 25808,
+  "fetched": "2026-12-13T16:05:23Z"
+ },
+ "spell:see-invisibility": {
+  "bytes": 25731,
+  "fetched": "2026-12-13T16:05:25Z"
+ },
+ "spell:seeming": {
+  "bytes": 26403,
+  "fetched": "2026-12-13T16:05:26Z"
+ },
+ "spell:sending": {
+  "bytes": 26218,
+  "fetched": "2026-12-13T16:05:27Z"
+ },
+ "spell:sequester": {
+  "bytes": 26046,
+  "fetched": "2026-12-13T16:05:28Z"
+ },
+ "spell:serpent-sting": {
+  "bytes": 25731,
+  "fetched": "2026-12-13T16:05:29Z"
+ },
+ "spell:shadow-word-pain": {
+  "bytes": 26018,
+  "fetched": "2026-12-13T16:05:30Z"
+ },
+ "spell:shapechange": {
+  "bytes": 26430,
+  "fetched": "2026-12-13T16:05:32Z"
+ },
+ "spell:shatter": {
+  "bytes": 25947,
+  "fetched": "2026-12-13T16:05:33Z"
+ },
+ "spell:shattering-star": {
+  "bytes": 25781,
+  "fetched": "2026-12-13T16:05:34Z"
+ },
+ "spell:shield": {
+  "bytes": 25702,
+  "fetched": "2026-12-13T16:05:35Z"
+ },
+ "spell:shield-of-faith": {
+  "bytes": 25550,
+  "fetched": "2026-12-13T16:05:36Z"
+ },
+ "spell:shillelagh": {
+  "bytes": 25761,
+  "fetched": "2026-12-13T16:05:37Z"
+ },
+ "spell:shining-smite": {
+  "bytes": 25802,
+  "fetched": "2026-12-13T16:05:39Z"
+ },
+ "spell:shocking-grasp": {
+  "bytes": 25815,
+  "fetched": "2026-12-13T16:05:40Z"
+ },
+ "spell:sigil-of-chains": {
+  "bytes": 25930,
+  "fetched": "2026-12-13T16:05:41Z"
+ },
+ "spell:sigil-of-flame": {
+  "bytes": 26127,
+  "fetched": "2026-12-13T16:05:42Z"
+ },
+ "spell:silence": {
+  "bytes": 25782,
+  "fetched": "2026-12-13T16:05:43Z"
+ },
+ "spell:silent-image": {
+  "bytes": 26441,
+  "fetched": "2026-12-13T16:05:44Z"
+ },
+ "spell:simbul-s-synostodweomer": {
+  "bytes": 25869,
+  "fetched": "2026-12-13T16:05:46Z"
+ },
+ "spell:simulacrum": {
+  "bytes": 26492,
+  "fetched": "2026-12-13T16:05:47Z"
+ },
+ "spell:sleep": {
+  "bytes": 26071,
+  "fetched": "2026-12-13T16:05:48Z"
+ },
+ "spell:sleet-storm": {
+  "bytes": 25912,
+  "fetched": "2026-12-13T16:05:49Z"
+ },
+ "spell:slow": {
+  "bytes": 26178,
+  "fetched": "2026-12-13T16:05:50Z"
+ },
+ "spell:songal-s-elemental-suffusion": {
+  "bytes": 27031,
+  "fetched": "2026-12-13T16:05:51Z"
+ },
+ "spell:sorcerer": {
+  "bytes": 69606,
+  "fetched": "2026-12-13T16:05:53Z"
+ },
+ "spell:sorcerous-burst": {
+  "bytes": 25922,
+  "fetched": "2026-12-13T16:05:54Z"
+ },
+ "spell:soul-reap": {
+  "bytes": 26041,
+  "fetched": "2026-12-13T16:05:55Z"
+ },
+ "spell:spare-the-dying": {
+  "bytes": 25686,
+  "fetched": "2026-12-13T16:05:56Z"
+ },
+ "spell:speak-with-animals": {
+  "bytes": 25918,
+  "fetched": "2026-12-13T16:05:57Z"
+ },
+ "spell:speak-with-dead": {
+  "bytes": 23351,
+  "fetched": "2026-12-13T16:05:58Z"
+ },
+ "spell:speak-with-plants": {
+  "bytes": 26301,
+  "fetched": "2026-12-13T16:06:00Z"
+ },
+ "spell:spellfire-flare": {
+  "bytes": 25926,
+  "fetched": "2026-12-13T16:06:01Z"
+ },
+ "spell:spellfire-storm": {
+  "bytes": 27520,
+  "fetched": "2026-12-13T16:06:02Z"
+ },
+ "spell:spider-climb": {
+  "bytes": 25929,
+  "fetched": "2026-12-13T16:06:03Z"
+ },
+ "spell:spike-growth": {
+  "bytes": 25977,
+  "fetched": "2026-12-13T16:06:04Z"
+ },
+ "spell:spirit-guardians": {
+  "bytes": 26236,
+  "fetched": "2026-12-13T16:06:05Z"
+ },
+ "spell:spirit-lantern": {
+  "bytes": 26833,
+  "fetched": "2026-12-13T16:06:07Z"
+ },
+ "spell:spiritual-weapon": {
+  "bytes": 25967,
+  "fetched": "2026-12-13T16:06:08Z"
+ },
+ "spell:staggering-smite": {
+  "bytes": 25734,
+  "fetched": "2026-12-13T16:06:09Z"
+ },
+ "spell:starfall": {
+  "bytes": 25828,
+  "fetched": "2026-12-13T16:06:10Z"
+ },
+ "spell:starry-wisp": {
+  "bytes": 25769,
+  "fetched": "2026-12-13T16:06:11Z"
+ },
+ "spell:steel-wind-strike": {
+  "bytes": 25755,
+  "fetched": "2026-12-13T16:06:13Z"
+ },
+ "spell:sticks-to-snakes": {
+  "bytes": 26841,
+  "fetched": "2026-12-13T16:06:14Z"
+ },
+ "spell:stinking-cloud": {
+  "bytes": 26015,
+  "fetched": "2026-12-13T16:06:15Z"
+ },
+ "spell:stone-shape": {
+  "bytes": 25993,
+  "fetched": "2026-12-13T16:06:16Z"
+ },
+ "spell:stoneskin": {
+  "bytes": 25753,
+  "fetched": "2026-12-13T16:06:17Z"
+ },
+ "spell:storm-of-vengeance": {
+  "bytes": 26544,
+  "fetched": "2026-12-13T16:06:18Z"
+ },
+ "spell:suggestion": {
+  "bytes": 26398,
+  "fetched": "2026-12-13T16:06:19Z"
+ },
+ "spell:summon-aberration": {
+  "bytes": 28879,
+  "fetched": "2026-12-13T16:06:21Z"
+ },
+ "spell:summon-beast": {
+  "bytes": 28422,
+  "fetched": "2026-12-13T16:06:22Z"
+ },
+ "spell:summon-celestial": {
+  "bytes": 28354,
+  "fetched": "2026-12-13T16:06:23Z"
+ },
+ "spell:summon-construct": {
+  "bytes": 28758,
+  "fetched": "2026-12-13T16:06:24Z"
+ },
+ "spell:summon-dinosaur": {
+  "bytes": 28763,
+  "fetched": "2026-12-13T16:06:25Z"
+ },
+ "spell:summon-dragon": {
+  "bytes": 28209,
+  "fetched": "2026-12-13T16:06:26Z"
+ },
+ "spell:summon-elemental": {
+  "bytes": 28356,
+  "fetched": "2026-12-13T16:06:27Z"
+ },
+ "spell:summon-fey": {
+  "bytes": 28714,
+  "fetched": "2026-12-13T16:06:29Z"
+ },
+ "spell:summon-fiend": {
+  "bytes": 29103,
+  "fetched": "2026-12-13T16:06:30Z"
+ },
+ "spell:summon-plant": {
+  "bytes": 28510,
+  "fetched": "2026-12-13T16:06:31Z"
+ },
+ "spell:summon-undead": {
+  "bytes": 29158,
+  "fetched": "2026-12-13T16:06:32Z"
+ },
+ "spell:sunbeam": {
+  "bytes": 26074,
+  "fetched": "2026-12-13T16:06:33Z"
+ },
+ "spell:sunburst": {
+  "bytes": 26056,
+  "fetched": "2026-12-13T16:06:34Z"
+ },
+ "spell:swift-quiver": {
+  "bytes": 25754,
+  "fetched": "2026-12-13T16:06:36Z"
+ },
+ "spell:sylune-s-viper": {
+  "bytes": 26314,
+  "fetched": "2026-12-13T16:06:37Z"
+ },
+ "spell:symbol": {
+  "bytes": 28389,
+  "fetched": "2026-12-13T16:06:38Z"
+ },
+ "spell:synaptic-static": {
+  "bytes": 26110,
+  "fetched": "2026-12-13T16:06:39Z"
+ },
+ "spell:tasha-s-bubbling-cauldron": {
+  "bytes": 26471,
+  "fetched": "2026-12-13T16:06:40Z"
+ },
+ "spell:tasha-s-hideous-laughter": {
+  "bytes": 26184,
+  "fetched": "2026-12-13T16:06:41Z"
+ },
+ "spell:telekinesis": {
+  "bytes": 26929,
+  "fetched": "2026-12-13T16:06:43Z"
+ },
+ "spell:telepathy": {
+  "bytes": 25896,
+  "fetched": "2026-12-13T16:06:44Z"
+ },
+ "spell:teleport": {
+  "bytes": 28924,
+  "fetched": "2026-12-13T16:06:45Z"
+ },
+ "spell:teleportation-circle": {
+  "bytes": 26721,
+  "fetched": "2026-12-13T16:06:46Z"
+ },
+ "spell:tenser-s-floating-disk": {
+  "bytes": 26323,
+  "fetched": "2026-12-13T16:06:47Z"
+ },
+ "spell:thaumaturgy": {
+  "bytes": 26297,
+  "fetched": "2026-12-13T16:06:48Z"
+ },
+ "spell:thorn-whip": {
+  "bytes": 25812,
+  "fetched": "2026-12-13T16:06:50Z"
+ },
+ "spell:throw-glaive": {
+  "bytes": 26073,
+  "fetched": "2026-12-13T16:06:51Z"
+ },
+ "spell:thunderclap": {
+  "bytes": 25940,
+  "fetched": "2026-12-13T16:06:52Z"
+ },
+ "spell:thunderous-smite": {
+  "bytes": 25828,
+  "fetched": "2026-12-13T16:06:53Z"
+ },
+ "spell:thunderwave": {
+  "bytes": 26044,
+  "fetched": "2026-12-13T16:06:54Z"
+ },
+ "spell:time-dilation": {
+  "bytes": 25688,
+  "fetched": "2026-12-13T16:06:55Z"
+ },
+ "spell:time-stop": {
+  "bytes": 25874,
+  "fetched": "2026-12-13T16:06:56Z"
+ },
+ "spell:toll-the-dead": {
+  "bytes": 25896,
+  "fetched": "2026-12-13T16:06:58Z"
+ },
+ "spell:tongues": {
+  "bytes": 25856,
+  "fetched": "2026-12-13T16:06:59Z"
+ },
+ "spell:tortoise-shell": {
+  "bytes": 25901,
+  "fetched": "2026-12-13T16:07:00Z"
+ },
+ "spell:tranquility": {
+  "bytes": 25809,
+  "fetched": "2026-12-13T16:07:01Z"
+ },
+ "spell:transfix": {
+  "bytes": 26546,
+  "fetched": "2026-12-13T16:07:02Z"
+ },
+ "spell:transmutation": {
+  "bytes": 44707,
+  "fetched": "2026-12-13T16:07:04Z"
+ },
+ "spell:transmutation-school": {
+  "bytes": 44707,
+  "fetched": "2026-12-13T16:07:05Z"
+ },
+ "spell:transport-via-plants": {
+  "bytes": 25701,
+  "fetched": "2026-12-13T16:07:06Z"
+ },
+ "spell:tree-of-life": {
+  "bytes": 26253,
+  "fetched": "2026-12-13T16:07:08Z"
+ },
+ "spell:tree-stride": {
+  "bytes": 26125,
+  "fetched": "2026-12-13T16:07:09Z"
+ },
+ "spell:true-polymorph": {
+  "bytes": 27764,
+  "fetched": "2026-12-13T16:07:10Z"
+ },
+ "spell:true-resurrection": {
+  "bytes": 26090,
+  "fetched": "2026-12-13T16:07:11Z"
+ },
+ "spell:true-seeing": {
+  "bytes": 25698,
+  "fetched": "2026-12-13T16:07:12Z"
+ },
+ "spell:true-strike": {
+  "bytes": 26163,
+  "fetched": "2026-12-13T16:07:13Z"
+ },
+ "spell:tsunami": {
+  "bytes": 26506,
+  "fetched": "2026-12-13T16:07:14Z"
+ },
+ "spell:uncertain-footing": {
+  "bytes": 26011,
+  "fetched": "2026-12-13T16:07:16Z"
+ },
+ "spell:unseen-servant": {
+  "bytes": 26393,
+  "fetched": "2026-12-13T16:07:17Z"
+ },
+ "spell:upheaval": {
+  "bytes": 26016,
+  "fetched": "2026-12-13T16:07:18Z"
+ },
+ "spell:vampiric-blood": {
+  "bytes": 25749,
+  "fetched": "2026-12-13T16:07:19Z"
+ },
+ "spell:vampiric-touch": {
+  "bytes": 26014,
+  "fetched": "2026-12-13T16:07:21Z"
+ },
+ "spell:vicious-mockery": {
+  "bytes": 25722,
+  "fetched": "2026-12-13T16:07:22Z"
+ },
+ "spell:vision-of-elapsing-eons": {
+  "bytes": 26163,
+  "fetched": "2026-12-13T16:07:23Z"
+ },
+ "spell:vitriolic-sphere": {
+  "bytes": 25919,
+  "fetched": "2026-12-13T16:07:24Z"
+ },
+ "spell:void-eruption": {
+  "bytes": 26126,
+  "fetched": "2026-12-13T16:07:25Z"
+ },
+ "spell:void-star": {
+  "bytes": 25996,
+  "fetched": "2026-12-13T16:07:26Z"
+ },
+ "spell:wail-of-the-banshee": {
+  "bytes": 25959,
+  "fetched": "2026-12-13T16:07:28Z"
+ },
+ "spell:wall-of-fire": {
+  "bytes": 26357,
+  "fetched": "2026-12-13T16:07:29Z"
+ },
+ "spell:wall-of-force": {
+  "bytes": 26276,
+  "fetched": "2026-12-13T16:07:30Z"
+ },
+ "spell:wall-of-ice": {
+  "bytes": 26711,
+  "fetched": "2026-12-13T16:07:31Z"
+ },
+ "spell:wall-of-stone": {
+  "bytes": 27255,
+  "fetched": "2026-12-13T16:07:32Z"
+ },
+ "spell:wall-of-thorns": {
+  "bytes": 26449,
+  "fetched": "2026-12-13T16:07:33Z"
+ },
+ "spell:wardaway": {
+  "bytes": 26131,
+  "fetched": "2026-12-13T16:07:35Z"
+ },
+ "spell:warding-bond": {
+  "bytes": 25977,
+  "fetched": "2026-12-13T16:07:36Z"
+ },
+ "spell:warlock": {
+  "bytes": 54206,
+  "fetched": "2026-12-13T16:07:37Z"
+ },
+ "spell:water-breathing": {
+  "bytes": 25814,
+  "fetched": "2026-12-13T16:07:38Z"
+ },
+ "spell:water-walk": {
+  "bytes": 26140,
+  "fetched": "2026-12-13T16:07:39Z"
+ },
+ "spell:waves-of-exhaustion": {
+  "bytes": 25971,
+  "fetched": "2026-12-13T16:07:41Z"
+ },
+ "spell:web": {
+  "bytes": 26451,
+  "fetched": "2026-12-13T16:07:43Z"
+ },
+ "spell:weird": {
+  "bytes": 25878,
+  "fetched": "2026-12-13T16:07:44Z"
+ },
+ "spell:wind-walk": {
+  "bytes": 26189,
+  "fetched": "2026-12-13T16:07:45Z"
+ },
+ "spell:wind-wall": {
+  "bytes": 26327,
+  "fetched": "2026-12-13T16:07:46Z"
+ },
+ "spell:wish": {
+  "bytes": 29158,
+  "fetched": "2026-12-13T16:07:47Z"
+ },
+ "spell:witch-bolt": {
+  "bytes": 26095,
+  "fetched": "2026-12-13T16:07:48Z"
+ },
+ "spell:wither-and-bloom": {
+  "bytes": 26514,
+  "fetched": "2026-12-13T16:07:50Z"
+ },
+ "spell:wizard": {
+  "bytes": 92282,
+  "fetched": "2026-12-13T16:07:51Z"
+ },
+ "spell:word-of-radiance": {
+  "bytes": 25649,
+  "fetched": "2026-12-13T16:07:52Z"
+ },
+ "spell:word-of-recall": {
+  "bytes": 25774,
+  "fetched": "2026-12-13T16:07:53Z"
+ },
+ "spell:wow": {
+  "bytes": 41351,
+  "fetched": "2026-12-13T16:07:54Z"
+ },
+ "spell:wrath": {
+  "bytes": 25661,
+  "fetched": "2026-12-13T16:07:55Z"
+ },
+ "spell:wrathful-smite": {
+  "bytes": 25807,
+  "fetched": "2026-12-13T16:07:57Z"
+ },
+ "spell:yolande-s-regal-presence": {
+  "bytes": 25990,
+  "fetched": "2026-12-13T16:07:58Z"
+ },
+ "spell:zone-of-amicability": {
+  "bytes": 25654,
+  "fetched": "2026-12-13T16:07:59Z"
+ },
+ "spell:zone-of-truth": {
+  "bytes": 26029,
+  "fetched": "2026-12-13T16:08:00Z"
+ },
+ "warlock:archfey": {
+  "bytes": 26992,
+  "fetched": "2026-12-13T16:08:01Z"
+ },
+ "warlock:archfey-patron": {
+  "bytes": 26992,
+  "fetched": "2026-12-13T16:08:03Z"
+ },
+ "warlock:celestial": {
+  "bytes": 26464,
+  "fetched": "2026-12-13T16:08:04Z"
+ },
+ "warlock:celestial-patron": {
+  "bytes": 26464,
+  "fetched": "2026-12-13T16:08:05Z"
+ },
+ "warlock:eldritch-invocation": {
+  "bytes": 40727,
+  "fetched": "2026-12-13T16:08:06Z"
+ },
+ "warlock:eldritch-invocations": {
+  "bytes": 40727,
+  "fetched": "2026-12-13T16:08:07Z"
+ },
+ "warlock:fiend": {
+  "bytes": 26205,
+  "fetched": "2026-12-13T16:08:09Z"
+ },
+ "warlock:fiend-patron": {
+  "bytes": 26205,
+  "fetched": "2026-12-13T16:08:10Z"
+ },
+ "warlock:great-old-one": {
+  "bytes": 27372,
+  "fetched": "2026-12-13T16:08:11Z"
+ },
+ "warlock:great-old-one-patron": {
+  "bytes": 27372,
+  "fetched": "2026-12-13T16:08:12Z"
+ },
+ "warlock:main": {
+  "bytes": 37502,
+  "fetched": "2026-12-13T16:08:13Z"
+ },
+ "warlock:spell-list": {
+  "bytes": 54206,
+  "fetched": "2026-12-13T16:08:15Z"
+ },
+ "warlock:undead-patron": {
+  "bytes": 27997,
+  "fetched": "2026-12-13T16:08:16Z"
+ },
+ "warlock:vestige-patron": {
+  "bytes": 31162,
+  "fetched": "2026-12-13T16:08:17Z"
+ },
+ "wizard:abjuration": {
+  "bytes": 25975,
+  "fetched": "2026-12-13T16:08:18Z"
+ },
+ "wizard:abjurer": {
+  "bytes": 25975,
+  "fetched": "2026-12-13T16:08:19Z"
+ },
+ "wizard:bladesinger": {
+  "bytes": 26392,
+  "fetched": "2026-12-13T16:08:20Z"
+ },
+ "wizard:conjurer": {
+  "bytes": 25810,
+  "fetched": "2026-12-13T16:08:22Z"
+ },
+ "wizard:divination": {
+  "bytes": 25395,
+  "fetched": "2026-12-13T16:08:23Z"
+ },
+ "wizard:diviner": {
+  "bytes": 25395,
+  "fetched": "2026-12-13T16:08:24Z"
+ },
+ "wizard:enchanter": {
+  "bytes": 26678,
+  "fetched": "2026-12-13T16:08:25Z"
+ },
+ "wizard:evocation": {
+  "bytes": 25409,
+  "fetched": "2026-12-13T16:08:26Z"
+ },
+ "wizard:evoker": {
+  "bytes": 25409,
+  "fetched": "2026-12-13T16:08:27Z"
+ },
+ "wizard:illusion": {
+  "bytes": 25693,
+  "fetched": "2026-12-13T16:08:29Z"
+ },
+ "wizard:illusionist": {
+  "bytes": 25693,
+  "fetched": "2026-12-13T16:08:30Z"
+ },
+ "wizard:main": {
+  "bytes": 39731,
+  "fetched": "2026-12-13T16:08:31Z"
+ },
+ "wizard:necromancer": {
+  "bytes": 27941,
+  "fetched": "2026-12-13T16:08:32Z"
+ },
+ "wizard:spell-list": {
+  "bytes": 92282,
+  "fetched": "2026-12-13T16:08:33Z"
+ },
+ "wizard:transmuter": {
+  "bytes": 29249,
+  "fetched": "2026-12-13T16:08:35Z"
+ }
+}
