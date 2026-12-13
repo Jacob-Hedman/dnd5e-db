@@ -116,9 +116,13 @@ def background(con, page, raw, md):
     skills = (w.field(body, "Skill Proficiencies") or "").replace(" and ", ", ") or None
     tools = w.field(body, "Tool Proficiency") or w.field(body, "Tool Proficiencies")
     name = re.sub(r"^Background:\s*", "", page_title(raw))
-    w.upsert(con, "background", {**w.common_row(page, name, body, src), "skills": skills, "tools": tools,
+    equip = w.field(body, "Equipment")  # same shape as SRD 5.2.1: "Choose A or B: (A) ...; or (B) 50 GP"
+    data = {"equipment_options": [{"choose": 1, "desc": equip}]} if equip else None
+    w.upsert(con, "background", {**w.common_row(page, name, body, src, data), "skills": skills, "tools": tools,
                                  "languages": w.field(body, "Languages"), "ability_options": opts or None,
                                  "feat": w.field(body, "Feat")})
+    if tools:  # SRD rows that lack a tool (Soldier's gaming set) take the wiki's
+        con.execute("UPDATE background SET tools=? WHERE ruleset=? AND name=? AND origin!='wikidot' AND tools IS NULL", (tools, RS, name))
 
 
 # ------------------------------------------------------------------ species
