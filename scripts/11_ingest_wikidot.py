@@ -213,6 +213,9 @@ def background(con, page, raw, md):
         return
     name = re.sub(r"^Background:\s*", "", page_title(raw))
     body = strip_sources(md)
+    if not field(body, "Skill Proficiencies"):  # "Optional Background Features", "Heroic Chronicle": rules pages, not backgrounds
+        report["background: no skills (not a background)"] += 1
+        return
     upsert(con, "background", {**common_row(page, name, body, sources),
                                "skills": field(body, "Skill Proficiencies"), "tools": field(body, "Tool Proficiencies"),
                                "languages": field(body, "Languages")})

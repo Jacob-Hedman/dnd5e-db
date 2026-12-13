@@ -78,7 +78,7 @@ Traits of a species or subspecies, in order.
 
 Columns: `id`, `species_slug`, `ruleset`, `name`, `text_md`, `ord`
 
-### `background` (168 rows)
+### `background` (165 rows)
 
 Backgrounds (2024 ones carry ability options and an origin feat).
 
@@ -144,7 +144,7 @@ This documentation.
 
 Columns: `tbl`, `col`, `doc`
 
-### `search_index` (6,353 rows)
+### `search_index` (6,350 rows)
 
 FTS5 over name + text_plain of every content table (kind, slug, ruleset unindexed).
 
