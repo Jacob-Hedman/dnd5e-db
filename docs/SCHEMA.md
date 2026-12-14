@@ -60,7 +60,7 @@ Subclasses.
 
 Columns: `class_slug`, `flavor` + the shared columns
 
-### `class_option` (208 rows)
+### `class_option` (218 rows)
 
 Pick-lists a class chooses from: invocations, maneuvers, infusions, disciplines...
 
@@ -144,7 +144,7 @@ This documentation.
 
 Columns: `tbl`, `col`, `doc`
 
-### `search_index` (6,350 rows)
+### `search_index` (6,360 rows)
 
 FTS5 over name + text_plain of every content table (kind, slug, ruleset unindexed).
 
