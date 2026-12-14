@@ -4,8 +4,8 @@ Input: sources/wikidot2024/raw/*.html (from 12_crawl_wikidot2024.py). Nothing is
 
 Same merge rule and helpers as 11_ingest_wikidot.py (loaded from it, with RS = '2024'): an entry the SRD
 already has keeps its SRD row and licence and only gains `data.also_in`; everything else is inserted with
-origin 'wikidot', license 'proprietary', content_type 'official'. Used: species, backgrounds, feats, spells
-and the subclasses of the twelve Player's Handbook classes. Unearthed Arcana and homebrew are dropped
+origin 'wikidot', license 'proprietary', content_type 'official'. Used: species, backgrounds, feats, spells,
+the subclasses of the twelve Player's Handbook classes and the Sorcerer's Metamagic options. Unearthed Arcana and homebrew are dropped
 (never crawled, and any page whose Source line says so is skipped).
 
     python3 scripts/13_ingest_wikidot2024.py
@@ -192,11 +192,27 @@ def subclass(con, page, raw, md):
                  "AND class_slug=? AND subclass_slug=?", (cls, sslug))
 
 
+# ------------------------------------------------------------------ class options
+
+def metamagic(con, page, raw, md):
+    """sorcerer:metamagic: the ten Metamagic options, one "### Name" section each (Source, Cost, text)."""
+    for name, text in w.sections(md, 3):
+        src = re.search(r"^Source:\s*(.+?)\s*$", text, re.M)
+        sources = [src.group(1)] if src else ["Player's Handbook"]
+        if w.skip(page, sources):
+            continue
+        body = re.sub(r"^Source:.*\n?", "", text, flags=re.M).strip()
+        w.upsert(con, "class_option", {**w.common_row(page, name, body, sources), "kind": "metamagic",
+                                       "slug": f"metamagic-{slugify(name)}", "class_slug": "sorcerer",
+                                       "prerequisite": None, "level_min": None},
+                 "AND kind=?", ("metamagic",))
+
+
 def main() -> int:
     con = connect()
     con.execute("DELETE FROM species_trait WHERE ruleset=? AND species_slug IN (SELECT slug FROM species WHERE origin='wikidot' AND ruleset=?)", (RS, RS))
     con.execute("DELETE FROM spell_list WHERE ruleset=? AND spell_slug IN (SELECT slug FROM spell WHERE origin='wikidot' AND ruleset=?)", (RS, RS))
-    for t in ("spell", "feat", "background", "species", "class_feature", "subclass"):
+    for t in ("spell", "feat", "background", "species", "class_feature", "subclass", "class_option"):
         con.execute(f"DELETE FROM {t} WHERE origin='wikidot' AND ruleset=?", (RS,))
     pages = sorted(f.stem.replace("__", ":") for f in w.RAW.glob("*.html"))
     for page in pages:
@@ -213,6 +229,8 @@ def main() -> int:
                 background(con, page, raw, md)
             elif cat == "species":
                 species(con, page, raw, md)
+            elif page == "sorcerer:metamagic":
+                metamagic(con, page, raw, md)
             elif cat in CLASSES:
                 subclass(con, page, raw, md)
             else:
